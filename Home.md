@@ -1,4 +1,4 @@
-# Documentação do sistema Suassu!
+## Documentação do sistema Suassu!
 
 * [Business process model](Business-process-model)
 
