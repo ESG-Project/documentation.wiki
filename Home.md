@@ -1,3 +1,3 @@
 Welcome to the Documentation wiki!
 
-Business Process Model
+[Business process model](Business process model)
