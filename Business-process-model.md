@@ -1,1 +1,1 @@
-Business process diagram
+[Business process diagram](Business-process-diagram)
