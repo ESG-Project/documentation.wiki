@@ -1,0 +1,1 @@
+![Maintain environmental licenses](https://github.com/ESG-Project/documentation/blob/main/business-model/analysis-model/interaction-diagram/maintain-licenses/maintain-licenses.png)
