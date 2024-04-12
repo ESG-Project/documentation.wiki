@@ -2,7 +2,7 @@
 | --- | --- |
 | **Use case** | Submit proposal |
 | **Actor** | Environmental consulting company |
-| **Stakeholders and interests** | 1. **Consulting company:** Description of activities well aligned with costs and schedule; <br> 2. **Client company:** Agility, clarity and objectivity in the response of the consulting company. |
+| **Stakeholders and interests** | 1. **Consulting company:** description of activities well aligned with costs and schedule; <br> 2. **Client company:** agility, clarity and objectivity in the response of the consulting company. |
 | **Pre-conditions** |  |
 | **Minimum guarantees** | The proposal was well formulated and without risk of loss and with profit margin. |
 | **Success guarantees** | The proposal was formulated in all details accepted by the client. |
