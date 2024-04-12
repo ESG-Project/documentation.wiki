@@ -1,3 +1,3 @@
-1. [Environmental management](Process-diagram-environmental-management)
-2. [Maintain environmental licenses](Process-diagram-maintain-environmental-licenses)
-3. [Maintain official correspondence](Process-diagram-maintain-official-correspondence)
+1. [Environmental management](Business-process-diagram-environmental-management)
+2. [Maintain environmental licenses](Business-process-diagram-maintain-environmental-licenses)
+3. [Maintain official correspondence](Business-process-diagram-maintain-official-correspondence)
