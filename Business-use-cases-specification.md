@@ -1,7 +1,7 @@
-**BUC01.** [Submit proposal](Use-case-specification-submit-proposal)
+**BUC01.** [Submit proposal](Business-use-case-specification-submit-proposal)
 
-**BUC02.** [Maintain licenses](Use-case-specification-maintain-licenses)
+**BUC02.** [Maintain licenses](Business-use-case-specification-maintain-licenses)
 
-**BUC03.** [Maintain protocols](Use-case-specification-maintain-protocols)
+**BUC03.** [Maintain protocols](Business-use-case-specification-maintain-protocols)
 
-**BUC04.** [Maintain official correspondence](Use-case-specification-maintain-official-correspondence)
+**BUC04.** [Maintain official correspondence](Business-use-case-specification-maintain-official-correspondence)
