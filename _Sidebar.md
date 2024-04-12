@@ -14,6 +14,10 @@
             4. [BUC04. Maintain official correspondence](Business-use-case-maintain-official-correpondence)
     3. Business analysis model
         1. [Business activity diagram](Business-activity-diagram)
+            1. [Submit proposal](Business-activity-diagram-submit-proposal)
+            2. [Maintain licenses](Business-activity-diagram-maintain-licenses)
+            3. [Maintain protocols](Business-activity-diagram-maintain-protocols)
+            4. [Maintain official correspondence](Business-activity-diagram-maintain-official-correspondence)
         2. [Business class diagram](Business-class-diagram)
         3. [Business interaction diagram](Business-interaction-diagram)
 2. [System model](System-model)
