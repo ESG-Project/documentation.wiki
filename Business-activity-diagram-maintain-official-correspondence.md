@@ -1,0 +1,1 @@
+![Maintain official correspondence](https://github.com/ESG-Project/documentation/blob/main/business-model/analysis-model/activity-diagram/maintain-crafts/maintain-crafts.png)
