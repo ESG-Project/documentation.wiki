@@ -15,5 +15,3 @@
 | --- |
 | **4a. The environmental agency does not accept the request** <br> &nbsp;&nbsp; 4a1. The environmental agency informs the reasons for the refusal; <br> &nbsp;&nbsp; 4a2. The consulting company then aligns with the agency's demands and requests the licenses again. |
 | **7a. The new demands have not yet been finalized** <br> &nbsp;&nbsp; 7a1. A renewal license is requested from the environmental agency; <br> &nbsp;&nbsp; 7a2. The environmental agency accepts the request and forwards the licenses containing the activity conditions. |
-
-*Table: Business use cases 4.*
