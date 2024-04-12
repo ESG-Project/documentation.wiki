@@ -1,0 +1,1 @@
+![Submit proposal](https://github.com/ESG-Project/documentation/blob/main/business-model/analysis-model/activity-diagram/submit-proposal/submit-proposal.png)
