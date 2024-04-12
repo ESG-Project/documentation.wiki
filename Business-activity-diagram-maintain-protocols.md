@@ -1,0 +1,1 @@
+![Maintain protocols](https://github.com/ESG-Project/documentation/blob/main/business-model/analysis-model/activity-diagram/maintain-protocols/maintain-protocols.png)
