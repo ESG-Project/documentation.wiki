@@ -6,4 +6,8 @@
     2. Business use cases
         1. [Business use cases diagram](Business-use-cases-diagram)
         2. [Business use cases specification](Business-use-cases-specification)
+            1. [BUC01. Submit proposal](Submit-proposal)
+            2. [BUC02. Maintain licenses](Maintain-licenses)
+            3. [BUC03. Maintain protocols](Maintain-protocols)
+            4. [BUC04. Maintain official correspondence](Maintain-crafts)
 2. [System model](System-model)
