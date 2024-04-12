@@ -1,0 +1,1 @@
+![Class diagram](https://github.com/ESG-Project/documentation/blob/main/business-model/analysis-model/class-diagram/class-diagram.png)
