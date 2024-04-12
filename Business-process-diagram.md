@@ -1,5 +1,3 @@
-**Environmental management** [Environmental management](Environmental-management)
-
-**Maintain environmental licenses** [Maintain environmental licenses](Maintain-environmental-licenses)
-
-**Maintain official correspondence** [Maintain official correspondence](Maintain-official-correspondence)
+1. [Environmental management](Environmental-management)
+2. [Maintain environmental licenses](Maintain-environmental-licenses)
+3. [Maintain official correspondence](Maintain-official-correspondence)
