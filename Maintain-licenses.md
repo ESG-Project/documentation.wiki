@@ -2,7 +2,7 @@
 | --- | --- |
 | **Use case** | Maintain licenses |
 | **Actor** | Environmental consulting company |
-| **Stakeholders and interests** | 1. **Consulting company:** Keep licenses regularized; <br> 2. **Client company:** License permission to operate on your project. |
+| **Stakeholders and interests** | 1. **Consulting company:** keep licenses regularized; <br> 2. **Client company:** license permission to operate on your project. |
 | **Pre-conditions** | The commercial proposal was accepted. |
 | **Minimum guarantees** | While the project is active, licenses must be regularized. |
 | **Success guarantees** | The project was finalized and the licenses regularized the project during its duration. |
