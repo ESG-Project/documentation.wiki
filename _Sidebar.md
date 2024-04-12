@@ -20,4 +20,8 @@
             4. [Maintain official correspondence](Business-activity-diagram-maintain-official-correspondence)
         2. [Business class diagram](Business-class-diagram)
         3. [Business interaction diagram](Business-interaction-diagram)
+            1. [Submit proposal](Business-interaction-diagram-submit-proposal)
+            2. [Maintain licenses](Business-interaction-diagram-maintain-environmental-licenses)
+            3. [Maintain protocols](Business-interaction-diagram-maintain-protocols)
+            4. [Maintain official correspondence](Business-interaction-diagram-maintain-official-correspondence)
 2. [System model](System-model)
