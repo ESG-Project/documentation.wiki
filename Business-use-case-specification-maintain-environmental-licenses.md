@@ -1,6 +1,6 @@
 | **Identification** | BUC02 |
 | --- | --- |
-| **Use case** | Maintain licenses |
+| **Use case** | Maintain licenses environmental |
 | **Actor** | Environmental consulting company |
 | **Stakeholders and interests** | 1. **Consulting company:** keep licenses regularized; <br> 2. **Client company:** license permission to operate on your project. |
 | **Pre-conditions** | The commercial proposal was accepted. |
