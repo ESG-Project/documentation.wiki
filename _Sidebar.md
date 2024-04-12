@@ -1,6 +1,6 @@
 # ***Suassu docs***
 ***
-## [Home](Home)
+[Home](Home)
 1. [Business model](Business-model)
     1. [Business process diagram](Business-process-diagram)
     2. Business use cases
