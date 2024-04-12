@@ -1,0 +1,1 @@
+![Maintain crafts](https://github.com/ESG-Project/documentation/blob/main/business-model/process-diagram/maintain-crafts/maintain-crafts.png)
