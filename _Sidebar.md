@@ -8,10 +8,10 @@
     2. Business use cases
         1. [Business use cases diagram](Business-use-cases-diagram)
         2. [Business use cases specification](Business-use-cases-specification)
-            1. [BUC01. Submit proposal](Business-use-case-submit-proposal)
-            2. [BUC02. Maintain environmental licenses](Business-use-case-maintain-environmental-licenses)
-            3. [BUC03. Maintain protocols](Business-use-case-maintain-protocols)
-            4. [BUC04. Maintain official correspondence](Business-use-case-maintain-official-correpondence)
+            1. [BUC01. Submit proposal](Business-use-case-specification-submit-proposal)
+            2. [BUC02. Maintain environmental licenses](Business-use-case-specification-maintain-environmental-licenses)
+            3. [BUC03. Maintain protocols](Business-use-case-specification-maintain-protocols)
+            4. [BUC04. Maintain official correspondence](Business-use-case-specification-maintain-official-correpondence)
     3. Business analysis model
         1. [Business activity diagram](Business-activity-diagram)
             1. [Submit proposal](Business-activity-diagram-submit-proposal)
