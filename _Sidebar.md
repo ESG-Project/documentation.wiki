@@ -10,4 +10,8 @@
             2. [BUC02. Maintain licenses](Maintain-licenses)
             3. [BUC03. Maintain protocols](Maintain-protocols)
             4. [BUC04. Maintain official correspondence](Maintain-crafts)
+    3. Business analysis model
+        1. [Business activity diagram](Business-activity-diagram)
+        2. [Business class diagram](Business-class-diagram)
+        3. [Business interaction diagram](Business-interaction-diagram)
 2. [System model](System-model)
