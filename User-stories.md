@@ -24,9 +24,10 @@
 | US22 | Como técnico, desejo manter o levantamento e monitoramento de flora de cada projeto. | Evolução | Pendente |
 | US23 | Como técnico, desejo manter o levantamento e monitoramento de fauna de cada projeto. | Evolução | Pendente |
 | US24 | Como técnico, desejo manter documentos para cada projeto por meio de links para acessar um repositório público externo. | Produto | Pendente |
-| US25 | Como técnico, desejo visualizar o dashboard com os dados estatísticos. | Produto | Pendente |
-| US26 | Como técnico, desejo manter as vistorias de cada projeto. | Evolução | Pendente |
-| US27 | Como técnico, desejo manter o Manifesto de Transporte de Resíduos (MTR) de cada projeto. | Evolução | Pendente |
-| US28 | Como técnico, desejo manter a topografia de cada projeto. | Evolução | Pendente |
-| US29 | Como técnico, desejo manter o registro fotográfico de cada projeto. | Evolução | Pendente |
-| US30 | Como técnico, desejo trocar mensagens pelo sistema. | Evolução | Pendente |
+| US25 | Como técnico, desejo manter o registro fotográfico de cada projeto. | Evolução | Pendente |
+| US26 | Como técnico, desejo manter o Manifesto de Transporte de Resíduos (MTR) de cada projeto. | Evolução | Pendente |
+| US27 | Como técnico, desejo manter a topografia de cada projeto. | Evolução | Pendente |
+| US28 | Como técnico, desejo trocar mensagens pelo sistema. | Evolução | Pendente |
+| US29 | Como técnico, desejo manter as vistorias de cada projeto. | Evolução | Pendente |
+| US30 | Como técnico, desejo visualizar o dashboard com os dados estatísticos. | Produto | Pendente |
+
