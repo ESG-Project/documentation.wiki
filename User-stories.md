@@ -29,5 +29,5 @@
 | US27 | Como técnico, desejo manter a topografia de cada projeto. | Evolução | Pendente |
 | US28 | Como técnico, desejo trocar mensagens pelo sistema. | Evolução | Pendente |
 | US29 | Como técnico, desejo manter as vistorias de cada projeto. | Evolução | Pendente |
-| US30 | Como técnico, desejo visualizar o dashboard com os dados estatísticos. | Produto | Pendente |
+| US30 | Como técnico, desejo visualizar o dashboard com os dados estatísticos. | Incremental | Pendente |
 
