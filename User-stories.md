@@ -23,7 +23,7 @@
 | US21 | Como técnico, desejo manter o manejo florestal de cada projeto. | Evolução | Pendente |
 | US22 | Como técnico, desejo manter o levantamento e monitoramento de flora de cada projeto. | Evolução | Pendente |
 | US23 | Como técnico, desejo manter o levantamento e monitoramento de fauna de cada projeto. | Evolução | Pendente |
-| US24 | Como técnico, desejo manter documentos para cada projeto por meio de links para acessar um repositório público externo. | Produto | Pendente |
+| US24 | Como técnico, desejo manter documentos para cada projeto por meio de links para acessar um repositório público externo. | Evolução | Pendente |
 | US25 | Como técnico, desejo manter o registro fotográfico de cada projeto. | Evolução | Pendente |
 | US26 | Como técnico, desejo manter o Manifesto de Transporte de Resíduos (MTR) de cada projeto. | Evolução | Pendente |
 | US27 | Como técnico, desejo manter a topografia de cada projeto. | Evolução | Pendente |
