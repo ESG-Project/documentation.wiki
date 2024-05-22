@@ -16,8 +16,8 @@
 | US14 | Como adm, desejo manter os produtos ofertados pela empresa para preenchimento da proposta comercial. | Produto | Em progresso |
 | US15 | Como técnico, desejo manter, para cada cliente, as propostas comerciais. | Produto | Em progresso |
 | US16 | Como técnico, desejo gerar, para cada proposta comercial, o documento da proposta comercial para ser enviada ao cliente. | Produto | Em progresso |
-| US17 | Como técnico, desejo gerar, para cada proposta comercial aceita, gerar as datas de pagamento. | Produto | Em progresso |
-| US18 | Como técnico, desejo manter o financeiro de cada projeto. | Produto | Pendente |
+| US17 | Como técnico, desejo manter o financeiro de cada projeto. | Produto | Pendente |
+| US18 | Como técnico, desejo gerar, para cada proposta comercial aceita, gerar as datas de pagamento. | Produto | Pendente |
 | US19 | Como técnico, desejo realizar a análise fitossociológica de cada projeto. | Produto | Pendente |
 | US20 | Como técnico, desejo manter o estudo de viabilidade de cada projeto. | Evolução | Pendente |
 | US21 | Como técnico, desejo manter o manejo florestal de cada projeto. | Evolução | Pendente |
