@@ -54,5 +54,5 @@
 <details>
   <summary>2. <a href="System-model">System model</a></summary>
 
-  2.1. [User stories](User-stories)
+  - [User stories](User-stories)
 </details>
