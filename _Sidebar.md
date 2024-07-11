@@ -3,11 +3,10 @@
 
 <details>
   <summary>1. <a href="Business-model">Business model</a></summary>
-
   <br />
 
   <details>
-    <summary>1.1 <a href="Business-process-diagram">Business process diagram</a></summary>
+    <summary>1.1. <a href="Business-process-diagram">Business process diagram</a></summary>
 
   - [Environmental management](Business-process-diagram-environmental-management)
   - [Maintain environmental licenses](Business-process-diagram-maintain-environmental-licenses)
@@ -17,7 +16,7 @@
   </details>
 
   <details>
-    <summary>1.2 <a href="Business-use-cases">Business use cases</a></summary>
+    <summary>1.2. <a href="Business-use-cases">Business use cases</a></summary>
 
   - [Business use cases diagram](Business-use-cases-diagram)
   - [Business use cases specification](Business-use-cases-specification)
@@ -30,7 +29,7 @@
   </details>
 
   <details>
-    <summary>1.3 <a href="Business-analysis-model">Business analysis model</a></summary>
+    <summary>1.3. <a href="Business-analysis-model">Business analysis model</a></summary>
 
   - [Business activity diagram](Business-activity-diagram)
     - [Submit proposal](Business-activity-diagram-submit-proposal)
@@ -53,4 +52,7 @@
 
 <details>
   <summary>2. <a href="System-model">System model</a></summary>
+  <br />
+
+  2.1. [User stories](User-stories)
 </details>
