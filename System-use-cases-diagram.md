@@ -1,0 +1,1 @@
+![Use cases](https://github.com/ESG-Project/documentation/blob/main/system-model/use-cases-diagram/use-cases-diagram.png)
