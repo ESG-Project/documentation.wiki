@@ -16,7 +16,7 @@
   </details>
 
   <details>
-    <summary>1.2. <a href="Business-use-cases">Business use cases</a></summary>
+    <summary>1.2. Business use cases</summary>
 
   - [Business use cases diagram](Business-use-cases-diagram)
   - [Business use cases specification](Business-use-cases-specification)
@@ -29,7 +29,7 @@
   </details>
 
   <details>
-    <summary>1.3. <a href="Business-analysis-model">Business analysis model</a></summary>
+    <summary>1.3. Business analysis model</summary>
 
   - [Business activity diagram](Business-activity-diagram)
     - [Submit proposal](Business-activity-diagram-submit-proposal)
