@@ -1,27 +1,56 @@
 # ***Suassu docs summary***
 [Home](Home)
-1. [Business model](Business-model)
-    1. [Business process diagram](Business-process-diagram)
-        1. [Environmental management](Business-process-diagram-environmental-management)
-        2. [Maintain environmental licenses](Business-process-diagram-maintain-environmental-licenses)
-        3. [Maintain official correspondence](Business-process-diagram-maintain-official-correspondence)
-    2. Business use cases
-        1. [Business use cases diagram](Business-use-cases-diagram)
-        2. [Business use cases specification](Business-use-cases-specification)
-            1. [BUC01. Submit proposal](Business-use-case-specification-submit-proposal)
-            2. [BUC02. Maintain environmental licenses](Business-use-case-specification-maintain-environmental-licenses)
-            3. [BUC03. Maintain protocols](Business-use-case-specification-maintain-protocols)
-            4. [BUC04. Maintain official correspondence](Business-use-case-specification-maintain-official-correpondence)
-    3. Business analysis model
-        1. [Business activity diagram](Business-activity-diagram)
-            1. [Submit proposal](Business-activity-diagram-submit-proposal)
-            2. [Maintain environmental licenses](Business-activity-diagram-maintain-environmental-licenses)
-            3. [Maintain protocols](Business-activity-diagram-maintain-protocols)
-            4. [Maintain official correspondence](Business-activity-diagram-maintain-official-correspondence)
-        2. [Business class diagram](Business-class-diagram)
-        3. [Business interaction diagram](Business-interaction-diagram)
-            1. [Submit proposal](Business-interaction-diagram-submit-proposal)
-            2. [Maintain licenses](Business-interaction-diagram-maintain-environmental-licenses)
-            3. [Maintain protocols](Business-interaction-diagram-maintain-protocols)
-            4. [Maintain official correspondence](Business-interaction-diagram-maintain-official-correspondence)
-2. [System model](System-model)
+
+<details>
+  <summary>1. <a href="Business-model">Business model</a></summary>
+
+  <br />
+
+  <details>
+    <summary>1.1 <a href="Business-process-diagram">Business process diagram</a></summary>
+
+  - [Environmental management](Business-process-diagram-environmental-management)
+  - [Maintain environmental licenses](Business-process-diagram-maintain-environmental-licenses)
+  - [Maintain official correspondence](Business-process-diagram-maintain-official-correspondence)
+  <br />
+
+  </details>
+
+  <details>
+    <summary>1.2 <a href="Business-use-cases">Business use cases</a></summary>
+
+  - [Business use cases diagram](Business-use-cases-diagram)
+  - [Business use cases specification](Business-use-cases-specification)
+    - [BUC01. Submit proposal](Business-use-case-specification-submit-proposal)
+    - [BUC02. Maintain environmental licenses](Business-use-case-specification-maintain-environmental-licenses)
+    - [BUC03. Maintain protocols](Business-use-case-specification-maintain-protocols)
+    - [BUC04. Maintain official correspondence](Business-use-case-specification-maintain-official-correpondence)
+  <br />
+
+  </details>
+
+  <details>
+    <summary>1.3 <a href="Business-analysis-model">Business analysis model</a></summary>
+
+  - [Business activity diagram](Business-activity-diagram)
+    - [Submit proposal](Business-activity-diagram-submit-proposal)
+    - [Maintain environmental licenses](Business-activity-diagram-maintain-environmental-licenses)
+    - [Maintain protocols](Business-activity-diagram-maintain-protocols)
+    - [Maintain official correspondence](Business-activity-diagram-maintain-official-correspondence)
+  - [Business class diagram](Business-class-diagram)
+  - [Business interaction diagram](Business-interaction-diagram)
+    - [Submit proposal](Business-interaction-diagram-submit-proposal)
+    - [Maintain licenses](Business-interaction-diagram-maintain-environmental-licenses)
+    - [Maintain protocols](Business-interaction-diagram-maintain-protocols)
+    - [Maintain official correspondence](Business-interaction-diagram-maintain-official-correspondence)
+  <br />
+
+  </details>
+
+</details>
+
+---
+
+<details>
+  <summary>2. <a href="System-model">System model</a></summary>
+</details>
