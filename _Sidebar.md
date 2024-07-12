@@ -74,8 +74,26 @@
         </details>
     </details>
 
-  - [System business rules](System-business-rules)
+  - <details>
+      <summary><a href="System-business-rules">System business rules</a></summary>
+
+      - **BR01.** [Technician CRUD restriction](System-business-rule-specification-technician-crud-restriction)
+      - **BR02.** [License renewal](System-business-rule-specification-license-renewal)
+    </details>
   - [System analysis class diagram](System-analysis-class-diagram)
   - [System class diagram](System-class-diagram)
-  - [System interaction diagrams](System-interaction-diagrams)
+  - <details>
+      <summary><a href="System-interaction-diagrams">System interaction diagrams</a></summary>
+
+      - [Maintain profile](System-use-case-specification-maintain-profile)
+      - [Maintain technician](System-interaction-diagram-maintain-technician)
+      - [Maintain client](System-interaction-diagram-maintain-client)
+      - [Maintain project](System-interaction-diagram-maintain-project)
+      - [Maintain environmental license](System-interaction-diagram-maintain-environmental-license)
+      - [Maintain conditioning](System-interaction-diagram-maintain-conditioning)
+      - [Maintain protocol](System-interaction-diagram-maintain-protocol)
+      - [Maintain craft](System-interaction-diagram-maintain-craft)
+      - [Maintain complement](System-interaction-diagram-maintain-complement)
+      - [Notify via email](System-interaction-diagram-notify-via-email)
+    </details>
 </details>
