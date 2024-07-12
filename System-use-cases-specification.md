@@ -3,3 +3,5 @@
 **UC02.** [Maintain technicians](System-use-case-specification-maintain-technicians)
 
 **UC03.** [Maintain clients](System-use-case-specification-maintain-clients)
+
+**UC04.** [Maintain projects](System-use-case-specification-maintain-projects)
