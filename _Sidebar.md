@@ -96,4 +96,9 @@
       - [Maintain complement](System-interaction-diagram-maintain-complement)
       - [Notify via email](System-interaction-diagram-notify-via-email)
     </details>
+  - <details>
+      <summary><a href="System-statecharts">System statecharts</a></summary>
+
+      - [Project statuses](System-statechart-project-statuses)
+    </details>
 </details>
