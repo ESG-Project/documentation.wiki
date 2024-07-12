@@ -49,8 +49,6 @@
   </details>
 </details>
 
----
-
 <details>
   <summary>2. <a href="System-model">System model</a></summary>
 
