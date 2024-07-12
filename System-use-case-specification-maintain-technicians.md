@@ -6,7 +6,7 @@
 | **Pre-conditions** | User is logged into the system as an administrator. |
 | **Minimum guarantees** | System prevents duplicate records. |
 | **Success guarantees** | User performs any CRUD manipulation of technicians. |
-| **Business rules** | RN01 (Table~\ref{tab:RN01}). |
+| **Business rules** | [BR01](https://github.com/ESG-Project/documentation/wiki/System-business-rule-specification-technician-crud-restriction). |
 
 | **Main Success Scenario** |
 | --- |
