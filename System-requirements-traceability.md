@@ -1,4 +1,4 @@
-| **Use story** | **Specification** | **Prototypes** |
+| **User story** | **Specification** | **Prototypes** |
 | --- | --- | --- |
 | US01 | **UC01.** [Maintain user profile](System-use-case-specification-maintain-user-profile) | [Profile page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=6-7&t=IyIQECpnJ1wAWij5-4), [Profile edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=6-7&t=IyIQECpnJ1wAWij5-4) |
 | US02 | **UC02.** [Maintain technicians](System-use-case-specification-maintain-technicians) | [Techs list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=7-11&t=IyIQECpnJ1wAWij5-4), [Tech register page (profile)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=7-18&t=IyIQECpnJ1wAWij5-4), [Tech register page (address)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=8-21&t=IyIQECpnJ1wAWij5-4), [Tech edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=8-25&t=IyIQECpnJ1wAWij5-4) |
