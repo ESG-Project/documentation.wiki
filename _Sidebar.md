@@ -96,6 +96,7 @@
       - [Maintain craft](System-interaction-diagram-maintain-craft)
       - [Maintain complement](System-interaction-diagram-maintain-complement)
       - [Notify via email](System-interaction-diagram-notify-via-email)
+      - [Expiration summary](System-use-case-specification-expiration)
     </details>
   - <details>
       <summary><a href="System-statecharts">System statecharts</a></summary>
