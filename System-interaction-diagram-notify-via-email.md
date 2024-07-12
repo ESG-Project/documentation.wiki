@@ -1,0 +1,1 @@
+![Notify via email](https://github.com/ESG-Project/documentation/blob/main/system-model/interaction-diagrams/notify-via-email/notify-via-email.png)
