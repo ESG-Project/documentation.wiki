@@ -6,7 +6,7 @@
 | **Pre-conditions** | User is logged into the system as an administrator or technician; <br> Has at least one registered client; <br> Has at least one registered project. |
 | **Minimum guarantees** | System prevents duplicate records. |
 | **Success guarantees** | User performs any CRUD manipulation or renewal of licenses. |
-| **Business rules** | RN02 (Table~\ref{tab:RN02}). |
+| **Business rules** | [BR02](https://github.com/ESG-Project/documentation/wiki/System-business-rule-specification-license-renewal). |
 
 | **Main Success Scenario** |
 | --- |
