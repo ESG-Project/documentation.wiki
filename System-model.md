@@ -6,3 +6,4 @@
 4. [System analysis class diagram](System-analysis-class-diagram)
 5. [System class diagram](System-class-diagram)
 6. [System interaction diagrams](System-interaction-diagrams)
+7. [System statecharts](System-statecharts)
