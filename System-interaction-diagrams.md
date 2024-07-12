@@ -1,4 +1,4 @@
-- [Maintain profile](System-use-case-specification-maintain-profile)
+- [Maintain profile](System-interaction-diagram-maintain-profile)
 - [Maintain technician](System-interaction-diagram-maintain-technician)
 - [Maintain client](System-interaction-diagram-maintain-client)
 - [Maintain project](System-interaction-diagram-maintain-project)
