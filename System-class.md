@@ -1,1 +1,0 @@
-![Class](https://github.com/ESG-Project/documentation/blob/main/system-model/class-diagram/class-diagram.png)
