@@ -19,3 +19,5 @@
 **UC10.** [Maintain complements](System-use-case-specification-maintain-complements)
 
 **UC11.** [Receive email notification](System-use-case-specification-receive-email-notification)
+
+**UC12.** [Expiration summary](System-use-case-specification-expiration)
