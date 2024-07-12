@@ -2,3 +2,4 @@
 2. System use cases 
     1. [System use cases diagram](System-use-cases-diagram)
     2. [System use cases specification](System-use-cases-specification)
+3. [System business rules](System-business-rules)
