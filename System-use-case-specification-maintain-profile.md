@@ -1,0 +1,1 @@
+![Maintain profile](https://github.com/ESG-Project/documentation/blob/main/system-model/interaction-diagrams/maintain-profile/maintain-profile.png)
