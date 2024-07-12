@@ -15,3 +15,7 @@
 **UC08.** [Maintain protocols](System-use-case-specification-maintain-protocols)
 
 **UC09.** [Maintain crafts](System-use-case-specification-maintain-crafts)
+
+**UC10.** [Maintain complements](System-use-case-specification-maintain-complements)
+
+**UC11.** [Receive email notification](System-use-case-specification-receive-email-notification)
