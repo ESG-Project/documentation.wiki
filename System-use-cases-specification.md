@@ -9,3 +9,9 @@
 **UC05.** [Access project location on the map](System-use-case-specification-access-project-location-on-the-map)
 
 **UC06.** [Maintain environmental licenses](System-use-case-specification-maintain-environmental-licenses)
+
+**UC07.** [Maintain conditionings](System-use-case-specification-maintain-conditionings)
+
+**UC08.** [Maintain protocols](System-use-case-specification-maintain-protocols)
+
+**UC09.** [Maintain crafts](System-use-case-specification-maintain-crafts)
