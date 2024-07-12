@@ -82,6 +82,7 @@
     </details>
   - [System analysis class diagram](System-analysis-class-diagram)
   - [System class diagram](System-class-diagram)
+
   - <details>
       <summary><a href="System-interaction-diagrams">System interaction diagrams</a></summary>
 
