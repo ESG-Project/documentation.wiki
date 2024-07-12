@@ -72,5 +72,10 @@
           - **UC10.** [Maintain complements](System-use-case-specification-maintain-complements)
           - **UC11.** [Receive email notification](System-use-case-specification-receive-email-notification)
         </details>
-    </details
+    </details>
+
+  - [System business rules](System-business-rules)
+  - [System analysis class diagram](System-analysis-class-diagram)
+  - [System class diagram](System-class-diagram)
+  - [System interaction diagrams](System-interaction-diagrams)
 </details>
