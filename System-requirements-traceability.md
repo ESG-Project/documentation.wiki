@@ -1,3 +1,5 @@
+* [Navigate to user stories](User-stories)
+
 | **User story** | **Specification** | **Prototypes** |
 | --- | --- | --- |
 | US01 | **UC01.** [Maintain user profile](System-use-case-specification-maintain-user-profile) | [Profile page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=6-7&t=IyIQECpnJ1wAWij5-4), [Profile edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=6-7&t=IyIQECpnJ1wAWij5-4) |
