@@ -1,0 +1,1 @@
+![Maintain project](https://github.com/ESG-Project/documentation/blob/main/system-model/interaction-diagrams/maintain-project/maintain-project.png)
