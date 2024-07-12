@@ -5,3 +5,5 @@
 **UC03.** [Maintain clients](System-use-case-specification-maintain-clients)
 
 **UC04.** [Maintain projects](System-use-case-specification-maintain-projects)
+
+**UC05.** [Access project location on the map](System-use-case-specification-access-project-location-on-the-map)
