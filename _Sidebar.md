@@ -55,4 +55,24 @@
   <summary>2. <a href="System-model">System model</a></summary>
 
   - [User stories](User-stories)
+  - <details>
+      <summary>System use cases</summary>
+
+      - [System use cases diagram](System-use-cases-diagram)
+      - <details>
+          <summary><a href="System-use-cases-specification">System use cases specification</a></summary>
+
+          - **UC01.** [Maintain user profile](System-use-case-specification-maintain-user-profile)
+          - **UC02.** [Maintain technicians](System-use-case-specification-maintain-technicians)
+          - **UC03.** [Maintain clients](System-use-case-specification-maintain-clients)
+          - **UC04.** [Maintain projects](System-use-case-specification-maintain-projects)
+          - **UC05.** [Access project location on the map](System-use-case-specification-access-project-location-on-the-map)
+          - **UC06.** [Maintain environmental licenses](System-use-case-specification-maintain-environmental-licenses)
+          - **UC07.** [Maintain conditionings](System-use-case-specification-maintain-conditionings)
+          - **UC08.** [Maintain protocols](System-use-case-specification-maintain-protocols)
+          - **UC09.** [Maintain crafts](System-use-case-specification-maintain-crafts)
+          - **UC10.** [Maintain complements](System-use-case-specification-maintain-complements)
+          - **UC11.** [Receive email notification](System-use-case-specification-receive-email-notification)
+        </details>
+    </details
 </details>
