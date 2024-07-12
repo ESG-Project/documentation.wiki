@@ -3,5 +3,5 @@
     1. [System use cases diagram](System-use-cases-diagram)
     2. [System use cases specification](System-use-cases-specification)
 3. [System business rules](System-business-rules)
-4. [System analysis class](System-analysis-class)
+4. [System analysis class diagram](System-analysis-class-diagram)
 5. [System class](System-class)
