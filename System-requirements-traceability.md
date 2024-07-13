@@ -14,4 +14,4 @@
 | US10 | **UC10.** [Maintain complements](System-use-case-specification-maintain-complements) | [Complements list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-49&t=lYZrkjimAV86QQ8i-4), [Complement register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-52&t=lYZrkjimAV86QQ8i-4) |
 | US11 | **UC11.** [Receive email notification](System-use-case-specification-receive-email-notification) | [Notification via e-mail](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=35-62&t=lYZrkjimAV86QQ8i-4) |
 | US12 | **UC12.** [Expiration summary](System-use-case-specification-expiration) | No prototype available |
-| US12 | **UC13.** [Maintain system parameters](System-use-case-maintain-system-parameters) | No prototype available |
+| US13 | **UC13.** [Maintain system parameters](System-use-case-maintain-system-parameters) | No prototype available |
