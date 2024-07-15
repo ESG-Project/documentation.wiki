@@ -18,3 +18,4 @@
 | US14 | **UC14.** [Maintain enterprise products](System-use-case-maintain-enterprise-products) | No prototype available |
 | US15 | **UC15.** [Maintain commercial proposals](System-use-case-maintain-commercial-proposals) | No prototype available |
 | US16 | **UC16.** [Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal) | No prototype available |
+| US17 | **UC17.** [Change proposal status](System-use-case-change-proposal-status) | No prototype available |
