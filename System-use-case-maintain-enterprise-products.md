@@ -2,7 +2,7 @@
 | --- | --- |
 | **Use case** | Maintain offered products |
 | **Actor** | Administrator |
-| **Stakeholders and interests** | Administrator: Ability to create, read, update, and delete the products offered by the company for commercial proposal preparation. |
+| **Stakeholders and interests** | Consulting company: Ability to create, read, update, and delete the products offered by the company for commercial proposal preparation. |
 | **Pre-conditions** | User is logged into the system as an administrator; <br> System has access to relevant product data storage. |
 | **Minimum guarantees** | System prevents invalid product entries. |
 | **Success guarantees** | Administrator successfully manages product information. |
