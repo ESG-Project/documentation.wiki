@@ -2,7 +2,7 @@
 | --- | --- |
 | **Use case** | Maintain system parameters |
 | **Actor** | Administrator |
-| **Stakeholders and interests** | Administrator: Ability to update and manage system parameters such as vehicle consumption, fuel price, and tax rates. |
+| **Stakeholders and interests** | Consulting company: Ability to update and manage system parameters such as vehicle consumption, fuel price, and tax rates. |
 | **Pre-conditions** | User is logged into the system as an administrator; <br> System has access to relevant data storage for parameters. |
 | **Minimum guarantees** | System prevents invalid parameter entries. |
 | **Success guarantees** | Administrator successfully updates and saves system parameters. |
