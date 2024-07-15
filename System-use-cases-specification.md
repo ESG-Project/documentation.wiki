@@ -25,3 +25,5 @@
 **UC13.** [Maintain system parameters](System-use-case-maintain-system-parameters)
 
 **UC14.** [Maintain enterprise products](System-use-case-maintain-enterprise-products)
+
+**UC15.** [Maintain commercial proposals](System-use-case-maintain-commercial-proposals)
