@@ -9,7 +9,7 @@
 
 | **Main Success Scenario** |
 | --- |
-| 1. This use case begins when the administrator access his profile area; <br> 2. The administrator navigates to the products management section; <br> 3. The system displays the list of current products offered by the company; <br> 4. The administrator selects to create, read, update, or delete a product; <br> 5. The administrator enters or modifies the product details (e.g., name, type, value); <br> 6. The administrator saves the changes; <br> 7. The system validates the input and updates the product information in the database; <br> 8. The system confirms the changes to the administrator. |
+| 1. This use case begins when the administrator access his profile area; <br> 2. The administrator navigates to the products management section; <br> 3. The system displays the list of current products offered by the company; <br> 4. The administrator selects to create, read, update, or delete a product; <br> 5. The administrator enters or modifies the product details (e.g., name, type, value, deliverable); <br> 6. The administrator saves the changes; <br> 7. The system validates the input and updates the product information in the database; <br> 8. The system confirms the changes to the administrator. |
 
 | **Extensions** |
 | --- |
