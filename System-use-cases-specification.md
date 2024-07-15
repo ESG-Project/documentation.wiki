@@ -23,3 +23,5 @@
 **UC12.** [Expiration summary](System-use-case-specification-expiration)
 
 **UC13.** [Maintain system parameters](System-use-case-maintain-system-parameters)
+
+**UC14.** [Maintain commercial proposal](System-use-case-maintain-commercial-proposal)
