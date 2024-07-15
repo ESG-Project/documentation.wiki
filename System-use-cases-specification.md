@@ -27,3 +27,5 @@
 **UC14.** [Maintain enterprise products](System-use-case-maintain-enterprise-products)
 
 **UC15.** [Maintain commercial proposals](System-use-case-maintain-commercial-proposals)
+
+**UC16.** [Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal)
