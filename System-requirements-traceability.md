@@ -15,3 +15,6 @@
 | US11 | **UC11.** [Receive email notification](System-use-case-specification-receive-email-notification) | [Notification via e-mail](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=35-62&t=lYZrkjimAV86QQ8i-4) |
 | US12 | **UC12.** [Expiration summary](System-use-case-specification-expiration) | No prototype available |
 | US13 | **UC13.** [Maintain system parameters](System-use-case-maintain-system-parameters) | No prototype available |
+| US14 | **UC14.** [Maintain enterprise products](System-use-case-maintain-enterprise-products) | No prototype available |
+| US15 | **UC15.** [Maintain commercial proposals](System-use-case-maintain-commercial-proposals) | No prototype available |
+| US16 | **UC16.** [Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal) | No prototype available |
