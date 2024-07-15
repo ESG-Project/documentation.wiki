@@ -29,3 +29,5 @@
 **UC15.** [Maintain commercial proposals](System-use-case-maintain-commercial-proposals)
 
 **UC16.** [Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal)
+
+**UC17.** [Change proposal status](System-use-case-change-proposal-status)
