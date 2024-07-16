@@ -19,3 +19,4 @@
 | US15 | **UC15.** [Maintain commercial proposals](System-use-case-maintain-commercial-proposals) | No prototype available |
 | US16 | **UC16.** [Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal) | No prototype available |
 | US17 | **UC17.** [Change proposal status](System-use-case-change-proposal-status) | No prototype available |
+| US18 | **UC18.** [Maintain financial transactions](System-use-case-maintain-financial-transactions) | No prototype available |
