@@ -31,3 +31,5 @@
 **UC16.** [Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal)
 
 **UC17.** [Change proposal status](System-use-case-change-proposal-status)
+
+**UC18.** [Maintain financial transactions](System-use-case-maintain-financial-transactions)
