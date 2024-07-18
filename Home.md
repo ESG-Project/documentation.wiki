@@ -3,3 +3,5 @@
 1. [Business model](Business-model)
 
 2. [System model](System-model)
+
+3. [Development patterns](Development-patterns)
