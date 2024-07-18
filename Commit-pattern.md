@@ -1,0 +1,1 @@
+This patterns follows the convention specified in [Conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
