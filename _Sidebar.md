@@ -106,6 +106,10 @@
   - [System requirements traceability](System-requirements-traceability)
 </details>
 
-3. [Development patterns](Development-patterns)
+<details>
+  <summary>3. <a href="Development-patterns">Development patterns</a></summary>
+
+  -  [Commit pattern](Commit-pattern)
+</details>
 
 4. [Development schedule](Development-schedule)
