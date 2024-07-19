@@ -1,5 +1,3 @@
-Aqui está a tabela com a correção da numeração dos IDs:
-
 | **ID** | **História de usuário** | **Classificação** | **Status** |
 |---|---|---|---|
 | US01 | Como usuário, desejo acessar meu perfil e mantê-lo. | MVP | Concluído |
