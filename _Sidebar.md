@@ -105,3 +105,7 @@
     </details>
   - [System requirements traceability](System-requirements-traceability)
 </details>
+
+3. [Development patterns](Development-patterns)
+
+4. [Development schedule](Development-schedule)
