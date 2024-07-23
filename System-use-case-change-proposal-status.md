@@ -15,7 +15,7 @@
 | --- |
 | **5a. Invalid status change** <br> 5a1. The system detects an error in the status change; <br> 5a2. The system displays an error message to the user. |
 | **5b. Status changed to "REFUSED"** <br> 5b1. The system provides an option to duplicate all proposal data into a new, editable proposal; <br> 5b2. The user confirms the duplication; <br> 5b3. The system creates a new proposal with the duplicated data. |
-| **5c. Status changed to "APPROVED"** <br> 5c1. The system creates a new project using the proposal data; <br> 5c2. The system returns the new project data in the status change response; <br> 5c3. The system displays the project data in a modal to the user; <br> 5c4. The user is asked if they want to navigate to the newly created project page; <br> 5c5. If the user confirms, the system navigates to the new project page. |
+| **5c. Status changed to "APPROVED"** <br> 5c1. The system asks the user if they want to link the proposal to an existing project or create a new one; <br> 5c2. If the user chooses to create a new project, the system creates a new project using the proposal data; <br> 5c3. If the user chooses to link to an existing project, the system links the proposal data to the selected project; <br> 5c4. The system returns the new or existing project data in the status change response; <br> 5c5. The system displays the project data in a modal to the user; <br> 5c6. The user is asked if they want to navigate to the newly created or updated project page; <br> 5c7. If the user confirms, the system navigates to the new or updated project page. |
 
 | **Alternative Flows** |
 | --- |
@@ -26,5 +26,5 @@
 | **Status Change Button**: There must be a button in the proposals list to change the status to "APPROVED" or "REFUSED". |
 | **Non-Editable Proposals**: Once the status is altered, the proposal must no longer be editable. |
 | **Duplication Option**: For refused proposals, provide an option to duplicate all the proposal data into a new, editable proposal. |
-| **Project Creation**: For accepted proposals, create a new project using the proposal data and inform the user via a modal. |
-| **Navigation Prompt**: Ask the user if they want to navigate to the newly created project page after a proposal is accepted. |
+| **Project Creation or Linking**: For accepted proposals, the system must ask if the user wants to link the proposal to an existing project or create a new project. |
+| **Navigation Prompt**: Ask the user if they want to navigate to the newly created or updated project page after a proposal is accepted. |
