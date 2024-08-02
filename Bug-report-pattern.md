@@ -8,7 +8,7 @@
 ### Descrição
 [Detalhes do bug, incluindo comportamento esperado e observado]
 
-### Passos para Reproduzir
+### Passos para reproduzir o bug
 [Instruções passo a passo]
 
 1. [Passo 1]
@@ -37,7 +37,7 @@
 - [ ] Regular
 - [ ] Cosmético
 
-### Informações Adicionais
+### Informações adicionais
 [Outras informações úteis]
 ```
 
