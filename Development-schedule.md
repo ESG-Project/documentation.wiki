@@ -2,7 +2,7 @@
 
 | **Tarefa** | **Stack** | **Status** |
 | --- | --- | --- |
-| US17 - Marcar a proposta comercial como aceita ou rejeitada | Backend, Frontend | Em progresso |
+| US17 - Marcar a proposta comercial como aceita ou rejeitada | Backend, Frontend | Concluído (06/08) |
 
 ### Sprint 6: 27 de Julho - 9 de Agosto
 
