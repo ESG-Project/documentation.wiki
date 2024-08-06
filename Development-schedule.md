@@ -8,9 +8,9 @@
 
 | **Tarefa** | **Stack** | **Status** |
 | --- | --- | --- |
-| Migrar o sistema para a nova versão do Next.js | Frontend | Pendente |
-| Refatoração leve das telas já implementadas | Frontend | Pendente |
-| Melhorar as services do backend para evitar duplicidade de código | Backend | Pendente |
+| Migrar o sistema para a nova versão do Next.js | Frontend | Em progresso |
+| Refatoração das telas já implementadas | Frontend | Em progresso |
+| Melhorar as services do backend para evitar duplicidade de código | Backend | Em progresso |
 | Correções de bugs conhecidos | Backend, Frontend | Pendente |
 
 ### Sprint 7: 10 de Agosto - 23 de Agosto
