@@ -16,7 +16,7 @@
 | US14 | Como adm, desejo manter os produtos ofertados pela empresa para preenchimento da proposta comercial. | Produto | Concluído |
 | US15 | Como técnico, desejo manter, para cada cliente, as propostas comerciais. | Produto | Concluído |
 | US16 | Como técnico, desejo gerar, para cada proposta comercial, o documento da proposta comercial para ser enviada ao cliente. | Produto | Concluído |
-| US17 | Como técnico, desejo marcar a proposta comercial como aceitada ou rejeitada. | Produto | Em progresso |
+| US17 | Como técnico, desejo marcar a proposta comercial como aceitada ou rejeitada. | Produto | Concluído |
 | US18 | Como gerente de finanças, desejo manter movimentações financeiras no sistema. (E.g.: valores à receber, recebidos e despesas.) | Produto | Pendente |
 | US19 | Como gerente de finanças, desejo visualizar um resumo de informações financeiras do mês atual. | Produto | Pendente |
 | US20 | Como gerente de finanças, desejo visualizar um calendário com as movimentações previstas para cada dia do mês. | Produto | Pendente |
