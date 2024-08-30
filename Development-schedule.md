@@ -8,16 +8,16 @@
 
 | **Tarefa** | **Stack** | **Status** |
 | --- | --- | --- |
-| Migrar o sistema para a nova versão do Next.js | Frontend | Em progresso |
+| Migrar o sistema para a nova versão do Next.js | Frontend | Concluído |
 | Refatoração das telas já implementadas | Frontend | Em progresso |
-| Melhorar as services do backend para evitar duplicidade de código | Backend | Em progresso |
+| Melhorar as services do backend para evitar duplicidade de código | Backend | Concluído (15/08) |
 | Correções de bugs conhecidos | Backend, Frontend | Pendente |
 
 ### Sprint 7: 10 de Agosto - 23 de Agosto
 
 | **Tarefa** | **Stack** | **Status** |
 | --- | --- | --- |
-| Criar permissões de acesso para cada role no sistema | Backend, Frontend | Pendente |
+| Criar permissões de acesso para cada role no sistema | Backend, Frontend | Em progresso |
 | Correções de bugs conhecidos | Backend, Frontend | Pendente |
 
 ### Sprint 8: 24 de Agosto - 6 de Setembro
