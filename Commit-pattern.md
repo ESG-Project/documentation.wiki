@@ -26,7 +26,7 @@ Aqui estão as especificações para os commits seguindo o padrão de [Commits C
 
 ### Escopo
 
-O escopo deve incluir o ID da issue e o nome do repositório, no formato `#ID - nome do repo`.
+O escopo deve incluir o ID da issue, no formato `SS-0`.
 
 ### Descrição
 
@@ -46,25 +46,25 @@ Uma breve descrição imperativa no presente do que foi feito.
 #### Commit com Corpo e Rodapé
 
 ```
-feat(#01 - meu-repo): adicionar funcionalidade de login
+feat(SS-01): adicionar funcionalidade de login
 
 Esta alteração adiciona a funcionalidade de login ao sistema. O usuário pode fazer login usando suas credenciais.
 
 BREAKING CHANGE: A estrutura da API de login foi alterada, exigindo mudanças na integração.
 
-Closes #01
+Closes SS-01
 ```
 
 #### Commit Simples
 
 ```
-fix(#02 - meu-repo): corrigir erro no formulário de registro
+fix(SS-02): corrigir erro no formulário de registro
 ```
 
 ### Diretrizes
 
 1. **Use frases imperativas no presente**: "adicionar", "corrigir" (não "adicionando", "corrigido").
-2. **Inclua o ID da issue e o nome do repositório no escopo**: Ex.: `(#01 - meu-repo)`.
+2. **Inclua o ID da issue e o nome do repositório no escopo**: Ex.: `(SS-01)`.
 3. **Mantenha a descrição breve e clara**.
 4. **Explique no corpo se a mudança for complexa**.
 5. **Use o rodapé para anotações importantes e fechar issues**.
