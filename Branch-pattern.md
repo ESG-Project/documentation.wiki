@@ -19,12 +19,12 @@ As branches devem seguir o seguinte formato:
 
 ### Exemplos
 
-- `feature/01-adicionar-login`
-- `bugfix/02-corrigir-botao-registro`
-- `hotfix/03-corrigir-login-em-producao`
+- `feature/SS-01`
+- `bugfix/SS-02`
+- `hotfix/SS03`
 - `release/1.0.0-preparacao`
-- `experiment/04-teste-de-nova-biblioteca`
-- `chore/05-atualizar-dependencias`
+- `experiment/SS-04`
+- `chore/SS-05`
 
 ### Diretrizes Gerais
 
@@ -39,19 +39,19 @@ As branches devem seguir o seguinte formato:
 #### Branch para uma Nova Funcionalidade
 
 ```
-feature/01-adicionar-login
+feature/SS-01
 ```
 
 #### Branch para Correção de Bug
 
 ```
-bugfix/02-corrigir-botao-registro
+bugfix/SS-02
 ```
 
 #### Branch para Correção Urgente em Produção
 
 ```
-hotfix/03-corrigir-login-em-producao
+hotfix/SS-03
 ```
 
 #### Branch para Preparação de Lançamento
@@ -63,13 +63,13 @@ release/1.0.0-preparacao
 #### Branch para Experimento
 
 ```
-experiment/04-teste-de-nova-biblioteca
+experiment/SS-04
 ```
 
 #### Branch para Tarefa de Manutenção
 
 ```
-chore/05-atualizar-dependencias
+chore/SS-05
 ```
 
 Seguir essas convenções ajudará a manter o repositório organizado e facilitará a colaboração e o gerenciamento de código.
