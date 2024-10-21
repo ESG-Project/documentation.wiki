@@ -19,12 +19,12 @@ As branches devem seguir o seguinte formato:
 
 ### Exemplos
 
-- `feature/SS-01`
-- `bugfix/SS-02`
-- `hotfix/SS03`
+- `feature/SUASSU-01`
+- `bugfix/SUASSU-02`
+- `hotfix/SUASSU-03`
 - `release/1.0.0-preparacao`
-- `experiment/SS-04`
-- `chore/SS-05`
+- `experiment/SUASSU-04`
+- `chore/SUASSU-05`
 
 ### Diretrizes Gerais
 
@@ -39,19 +39,19 @@ As branches devem seguir o seguinte formato:
 #### Branch para uma Nova Funcionalidade
 
 ```
-feature/SS-01
+feature/SUASSU-01
 ```
 
 #### Branch para Correção de Bug
 
 ```
-bugfix/SS-02
+bugfix/SUASSU-02
 ```
 
 #### Branch para Correção Urgente em Produção
 
 ```
-hotfix/SS-03
+hotfix/SUASSU-03
 ```
 
 #### Branch para Preparação de Lançamento
@@ -63,13 +63,13 @@ release/1.0.0-preparacao
 #### Branch para Experimento
 
 ```
-experiment/SS-04
+experiment/SUASSU-04
 ```
 
 #### Branch para Tarefa de Manutenção
 
 ```
-chore/SS-05
+chore/SUASSU-05
 ```
 
 Seguir essas convenções ajudará a manter o repositório organizado e facilitará a colaboração e o gerenciamento de código.
