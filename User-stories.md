@@ -1,37 +1,73 @@
-| **ID** | **História de usuário** | **Classificação** | **Status** |
-|---|---|---|---|
-| US01 | Como usuário, desejo acessar meu perfil e mantê-lo. | MVP | Concluído |
-| US02 | Como adm, desejo manter os técnicos da minha empresa. | MVP | Concluído |
-| US03 | Como técnico, desejo manter os clientes da minha empresa. | MVP | Concluído |
-| US04 | Como técnico, desejo manter os projetos de cada cliente da minha empresa. | MVP | Concluído |
-| US05 | Como técnico, desejo manter a localização por mapa de cada projeto. | MVP | Concluído |
-| US06 | Como técnico, desejo manter, para cada projeto, as suas licenças ambientais. | MVP | Concluído |
-| US07 | Como técnico, desejo manter, para cada licença, as suas condicionantes. | MVP | Concluído |
-| US08 | Como técnico, desejo manter os protocolos de cada projeto. | MVP | Concluído |
-| US09 | Como técnico, desejo manter, para cada projeto, os seus ofícios. | MVP | Concluído |
-| US10 | Como técnico, desejo manter, para cada ofício, as suas complementações. | MVP | Concluído |
-| US11 | Como técnico, desejo receber notificações via e-mail sobre os vencimentos próximos e pendentes relacionados aos projeto da minha empresa. | MVP | Concluído |
-| US12 | Como técnico, desejo visualizar um resumo dos vencimentos próximos e pendentes pelo sistema. | Produto | Concluído |
-| US13 | Como adm, desejo manter parâmetros no sistema ex.: (consumo/L do meu automóvel, valor da gasolina, taxa de tributação). | Produto | Concluído |
-| US14 | Como adm, desejo manter os produtos ofertados pela empresa para preenchimento da proposta comercial. | Produto | Concluído |
-| US15 | Como técnico, desejo manter, para cada cliente, as propostas comerciais. | Produto | Concluído |
-| US16 | Como técnico, desejo gerar, para cada proposta comercial, o documento da proposta comercial para ser enviada ao cliente. | Produto | Concluído |
-| US17 | Como técnico, desejo marcar a proposta comercial como aceitada ou rejeitada. | Produto | Concluído |
-| US18 | Como gerente de finanças, desejo manter movimentações financeiras no sistema. (E.g.: valores à receber, recebidos e despesas.) | Produto | Pendente |
-| US19 | Como gerente de finanças, desejo visualizar um resumo de informações financeiras do mês atual. | Produto | Pendente |
-| US20 | Como gerente de finanças, desejo visualizar um calendário com as movimentações previstas para cada dia do mês. | Produto | Pendente |
-| US21 | Como gerente de finanças, desejo visualizar uma lista com todos projetos da empresa. | Produto | Pendente |
-| US22 | Como gerente de finanças, desejo acessar as informações financeiras de um projeto específico. | Produto | Pendente |
-| US23 | Como gerente de finanças, desejo gerar, para cada proposta comercial aceita, gerar as movimentações financeiras. | Produto | Pendente |
-| US24 | Como técnico, desejo realizar a análise fitossociológica de cada projeto. | Produto | Pendente |
-| US25 | Como técnico, desejo manter o estudo de viabilidade de cada projeto. | Evolução | Pendente |
-| US26 | Como técnico, desejo manter o manejo florestal de cada projeto. | Evolução | Pendente |
-| US27 | Como técnico, desejo manter o levantamento e monitoramento de flora de cada projeto. | Evolução | Pendente |
-| US28 | Como técnico, desejo manter o levantamento e monitoramento de fauna de cada projeto. | Evolução | Pendente |
-| US29 | Como técnico, desejo manter documentos para cada projeto por meio de links para acessar um repositório público externo. | Evolução | Pendente |
-| US30 | Como técnico, desejo manter o registro fotográfico de cada projeto. | Evolução | Pendente |
-| US31 | Como técnico, desejo manter o Manifesto de Transporte de Resíduos (MTR) de cada projeto. | Evolução | Pendente |
-| US32 | Como técnico, desejo manter a topografia de cada projeto. | Evolução | Pendente |
-| US33 | Como técnico, desejo trocar mensagens pelo sistema. | Evolução | Pendente |
-| US34 | Como técnico, desejo manter as vistorias de cada projeto. | Evolução | Pendente |
-| US35 | Como técnico, desejo visualizar um painel com os dados estatísticos gerais sobre os projetos. | Incremental | Pendente |
+[← Home](Home)
+
+# User Stories
+
+This document contains all user stories for the Suassu environmental management system. The stories are organized by classification (MVP, Product, Evolution, and Incremental) and include their current implementation status.
+
+## Status Legend
+- **Completed**: Feature implemented and in production
+- **Pending**: Feature planned but not yet implemented
+
+## MVP Stories
+These are the essential features for the initial system release.
+
+| **ID** | **User Story** | **Status** |
+|---|---|---|
+| US01 | As a user, I want to access and maintain my profile. | Completed |
+| US02 | As an admin, I want to maintain technicians in my company. | Completed |
+| US03 | As a technician, I want to maintain clients in my company. | Completed |
+| US04 | As a technician, I want to maintain projects for each client in my company. | Completed |
+| US05 | As a technician, I want to maintain the map location for each project. | Completed |
+| US06 | As a technician, I want to maintain environmental licenses for each project. | Completed |
+| US07 | As a technician, I want to maintain conditions for each license. | Completed |
+| US08 | As a technician, I want to maintain protocols for each project. | Completed |
+| US09 | As a technician, I want to maintain official letters for each project. | Completed |
+| US10 | As a technician, I want to maintain complements for each official letter. | Completed |
+| US11 | As a technician, I want to receive email notifications about upcoming and pending deadlines related to my company's projects. | Completed |
+
+## Product Stories
+Features planned for the first complete version of the product.
+
+| **ID** | **User Story** | **Status** |
+|---|---|---|
+| US12 | As a technician, I want to view a summary of upcoming and pending deadlines in the system. | Completed |
+| US13 | As an admin, I want to maintain system parameters (e.g., vehicle fuel consumption, gasoline price, tax rate). | Completed |
+| US14 | As an admin, I want to maintain products offered by the company for commercial proposal completion. | Completed |
+| US15 | As a technician, I want to maintain commercial proposals for each client. | Completed |
+| US16 | As a technician, I want to generate a commercial proposal document for each proposal to be sent to the client. | Completed |
+| US17 | As a technician, I want to mark commercial proposals as accepted or rejected. | Completed |
+| US18 | As a finance manager, I want to maintain financial transactions in the system (e.g., receivables, received amounts, and expenses). | Pending |
+| US19 | As a finance manager, I want to view a summary of current month's financial information. | Pending |
+| US20 | As a finance manager, I want to view a calendar with scheduled transactions for each day of the month. | Pending |
+| US21 | As a finance manager, I want to view a list of all company projects. | Pending |
+| US22 | As a finance manager, I want to access financial information for a specific project. | Pending |
+| US23 | As a finance manager, I want to generate financial transactions for each accepted commercial proposal. | Pending |
+| US24 | As a technician, I want to perform phytosociological analysis for each project. | Pending |
+
+## Evolution Stories
+Features planned for future system versions.
+
+| **ID** | **User Story** | **Status** |
+|---|---|---|
+| US25 | As a technician, I want to maintain feasibility studies for each project. | Pending |
+| US26 | As a technician, I want to maintain forest management for each project. | Pending |
+| US27 | As a technician, I want to maintain flora survey and monitoring for each project. | Pending |
+| US28 | As a technician, I want to maintain fauna survey and monitoring for each project. | Pending |
+| US29 | As a technician, I want to maintain documents for each project through links to an external public repository. | Pending |
+| US30 | As a technician, I want to maintain photographic records for each project. | Pending |
+| US31 | As a technician, I want to maintain Waste Transport Manifest (MTR) for each project. | Pending |
+| US32 | As a technician, I want to maintain topography for each project. | Pending |
+| US33 | As a technician, I want to exchange messages through the system. | Pending |
+| US34 | As a technician, I want to maintain inspections for each project. | Pending |
+
+## Incremental Stories
+Additional features that can be implemented as needed.
+
+| **ID** | **User Story** | **Status** |
+|---|---|---|
+| US35 | As a technician, I want to view a dashboard with general statistical data about projects. | Pending |
+
+## Related Documents
+- [System Use Cases](System-use-cases)
+- [Business Rules](Business-rules)
+- [Requirements Traceability](Requirements-traceability)
