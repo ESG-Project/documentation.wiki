@@ -1,8 +1,5 @@
 [← Home](Home) / [Requirements](Requirements)
 
-# Business Rules Specification
-
-## Overview
 This document provides an overview of the business rules that govern the system's behavior and operations. Each business rule is documented in detail in its respective specification file.
 
 ## Business Rules List

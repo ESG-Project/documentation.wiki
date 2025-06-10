@@ -1,7 +1,5 @@
 [← Home](Home) / [Requirements](Requirements)
 
-# User Stories
-
 This document contains all user stories for the Suassu environmental management system. The stories are organized by classification (MVP, Product, Evolution, and Incremental) and include their current implementation status.
 
 ## User Story Template and Approach
