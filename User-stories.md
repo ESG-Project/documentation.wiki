@@ -4,9 +4,27 @@
 
 This document contains all user stories for the Suassu environmental management system. The stories are organized by classification (MVP, Product, Evolution, and Incremental) and include their current implementation status.
 
-## Status Legend
-- **Completed**: Feature implemented and in production
-- **Pending**: Feature planned but not yet implemented
+## User Story Template and Approach
+
+Each user story follows the standard format:
+```
+As a [role], I want to [action] so that [benefit]
+```
+
+### Template Components:
+- **Role**: Defines who wants the feature (e.g., technician, admin, finance manager)
+- **Action**: Describes what the user wants to do
+- **Benefit**: Explains why the user wants this feature (implicit in our stories)
+
+### Classification Categories:
+1. **MVP Stories**: Essential features for the initial release
+2. **Product Stories**: Features for the first complete version
+3. **Evolution Stories**: Features planned for future versions
+4. **Incremental Stories**: Additional features that can be implemented as needed
+
+### Status Tracking:
+- **Completed**: Feature is implemented and in production
+- **Pending**: Feature is planned but not yet implemented
 
 ## MVP Stories
 These are the essential features for the initial system release.
