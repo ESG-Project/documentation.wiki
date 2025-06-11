@@ -1,7 +1,8 @@
 [← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
 
-| **Identification** | UC02 |
+|     |     |
 | --- | --- |
+| **Identification** | UC02 |
 | **Use case** | Maintain technicians |
 | **Actors** | Administrator |
 | **Stakeholders and interests** | Consulting company: Ability to maintain information about the company's technicians. |
@@ -10,11 +11,62 @@
 | **Success guarantees** | User performs any CRUD manipulation of technicians. |
 | **Business rules** | [BR01](https://github.com/ESG-Project/documentation/wiki/System-business-rule-specification-technician-crud-restriction). |
 
-| **Main Success Scenario** |
-| --- |
-| 1. This use case begins when the user selects the option to list technicians; <br> 2. The system redirects to a list of registered technicians; <br> 3. The user then accesses the option to register a new technician; <br> 4. The system redirects to the technician registration form; <br> 5. The user fills in the technician's information; <br> 6. The user selects the save option; <br> 7. The system informs that the technician has been successfully registered. |
+## Main Success Scenario
+| User Action | System Response |
+| --- | --- |
+| 1. This use case begins when the user selects the option to list technicians | 2. The system displays the list of registered technicians |
+| 3. The user accesses the option to register a new technician | 4. The system displays the technician registration form |
+| 5. The user fills in the technician's information | 6. The system validates the input |
+| 7. The user selects the save option | 8. The system validates all information and saves the technician data |
+| | 9. The system confirms the successful registration of the technician |
 
-| **Extensions** |
-| --- |
-| **3a. Edit technician** <br> 3a1. The user then accesses the option to edit technician; <br> 3a2. The system then enables the function to make changes to the fields; <br> 3a3. The user selects the save option; <br> 3a4. The system informs that the technician has been successfully updated. |
-| **3b. Delete technician** <br> 3b1. The user then accesses the option to delete technician; <br> 3b2. The system then requests confirmation of the deletion; <br> 3b3. The user selects the confirm option; <br> 3b4. The system informs that the technician has been successfully deleted. |
+### Extensions
+#### **5a Invalid technician information**
+| User Action | System Response |
+| --- | --- |
+| | 1. The system detects invalid or missing information |
+| | 2. The system displays an error message to the user |
+| 3. The user corrects the information and resubmits | 4. The system validates the corrected information |
+
+#### **3a Edit technician**
+| User Action | System Response |
+| --- | --- |
+| 1. The user accesses the option to edit a technician | 2. The system displays the technician information in an editable form |
+| 3. The user modifies the technician's information | 4. The system validates the changes |
+| 5. The user selects the save option | 6. The system validates all information and updates the technician data |
+| | 7. The system confirms the successful update of the technician |
+
+#### **3b Delete technician**
+| User Action | System Response |
+| --- | --- |
+| 1. The user accesses the option to delete a technician | 2. The system displays a confirmation dialog |
+| 3. The user confirms the deletion | 4. The system verifies if the technician can be deleted |
+| | 5. The system removes the technician data |
+| | 6. The system confirms the successful deletion of the technician |
+
+### Alternative Flows
+#### **3c User cancels the action**
+| User Action | System Response |
+| --- | --- |
+| 1. The user cancels the action | 2. The system returns to the technicians list without making any changes |
+
+#### **3b.1 Technician cannot be deleted**
+| User Action | System Response |
+| --- | --- |
+| | 1. The system detects that the technician has associated records (e.g., projects, tasks) |
+| | 2. The system displays an error message explaining why the technician cannot be deleted |
+| | 3. The system returns to the technicians list |
+
+### Special Requirements
+
+- **Technician Information**: Must include name, contact information, specialization, certifications, and other relevant professional details.
+- **Duplicate Prevention**: The system must check for existing technicians with similar information before saving.
+- **Data Validation**: All technician information must be validated according to business rules.
+- **Access Control**: Only administrators can modify technician information.
+- **Audit Trail**: The system must maintain a history of all changes made to technician records.
+- **Soft Delete**: When a technician is deleted, their information should be archived rather than permanently removed.
+- **Search Functionality**: The system must provide search and filter capabilities for the technician list.
+- **Export Option**: The system must allow exporting technician information to common formats (e.g., PDF, Excel).
+- **Certification Tracking**: The system must track technician certifications and their expiration dates.
+- **Availability Management**: The system must track technician availability and workload.
+- **Role Assignment**: The system must support assigning specific roles and responsibilities to technicians.
