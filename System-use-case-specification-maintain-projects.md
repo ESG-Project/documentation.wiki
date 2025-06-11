@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC04 |
 | --- | --- |
 | **Use case** | Maintain projects |
-| **Actor** | Administrator, Technician |
+| **Actors** | Administrator, Technician |
 | **Stakeholders and interests** | Consulting company: Ability to maintain the projects of each client of the company. |
 | **Pre-conditions** | User is logged into the system as an administrator or technician; <br> Has at least one registered client. |
 | **Minimum guarantees** | System prevents duplicate records. |

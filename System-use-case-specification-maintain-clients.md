@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC03 |
 | --- | --- |
 | **Use case** | Maintain clients |
-| **Actor** | Administrator, Technician |
+| **Actors** | Administrator, Technician |
 | **Stakeholders and interests** | Consulting company: Ability to maintain information about the company's clients. |
 | **Pre-conditions** | User is logged into the system as an administrator or technician. |
 | **Minimum guarantees** | System prevents duplicate records. |

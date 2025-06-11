@@ -1,9 +1,11 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC11 |
 | --- | --- |
-| **Use case** | Receive email notification |
-| **Actor** | Administrator, Technician |
+| **Use case** | Receive email alert for documental expirations |
+| **Actors** | Administrator, Technician |
 | **Stakeholders and interests** | Consulting company: Ability to receive notifications about pending and upcoming expirations. |
-| **Pre-conditions** | User is logged into the system as an administrator or technician; <br> Has at least one registered client; <br> Has at least one registered project; <br> Has at least one registered license or craft. |
+| **Pre-conditions** | User has a role as an administrator or technician; <br> Has at least one registered client; <br> Has at least one registered project; <br> Has at least one registered license or craft. |
 | **Minimum guarantees** | System sends an email. |
 | **Success guarantees** | User receives an email containing the expiration information. |
 

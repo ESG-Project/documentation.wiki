@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC16 |
 | --- | --- |
 | **Use case** | Generate and export commercial proposal |
-| **Actor** | Administrator, Technician |
+| **Actors** | Administrator, Technician |
 | **Stakeholders and interests** | Consulting company: Ability to generate a comprehensive commercial proposal document and export it for sharing with clients. |
 | **Pre-conditions** | User is logged into the system as an administrator or technician; <br> System has access to the saved proposal details in the database. |
 | **Minimum guarantees** | System generates a proposal document without errors. |

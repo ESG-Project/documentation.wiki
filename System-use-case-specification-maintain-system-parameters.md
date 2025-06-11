@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC13 |
 | --- | --- |
 | **Use case** | Maintain system parameters |
-| **Actor** | Administrator |
+| **Actors** | Administrator |
 | **Stakeholders and interests** | Consulting company: Ability to update and manage system parameters such as vehicle consumption, fuel price, and tax rates. |
 | **Pre-conditions** | User is logged into the system as an administrator; <br> System has access to relevant data storage for parameters. |
 | **Minimum guarantees** | System prevents invalid parameter entries. |

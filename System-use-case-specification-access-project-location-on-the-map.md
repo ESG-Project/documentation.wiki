@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC05 |
 | --- | --- |
 | **Use case** | Access project location on the map |
-| **Actor** | Administrator, Technician |
+| **Actors** | Administrator, Technician |
 | **Stakeholders and interests** | Consulting company: Ability to access the map location of each client's projects. |
 | **Pre-conditions** | User is logged into the system as an administrator or technician; <br> Has at least one registered client; <br> Has at least one registered project. |
 | **Minimum guarantees** | System informs service unavailability. |

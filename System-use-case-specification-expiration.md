@@ -1,7 +1,7 @@
 | **Identification** | UC12 |
 | --- | --- |
 | **Use case** | View summary of upcoming and pending expirations |
-| **Actor** | Administrator, Technician |
+| **Actors** | Administrator, Technician |
 | **Stakeholders and interests** | Consulting company: Ability to quickly view and manage upcoming and pending expirations. |
 | **Pre-conditions** | User is logged into the system as an administrator or technician; <br> Has at least one registered client; <br> Has at least one registered project; <br> Has at least one registered license or craft; <br> Has at least one document with a close or pending expiration. |
 | **Minimum guarantees** | System displays a summary of expirations without errors. |

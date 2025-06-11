@@ -1,35 +1,52 @@
-**UC01.** [Maintain user profile](System-use-case-specification-maintain-user-profile)
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases)
 
-**UC02.** [Maintain technicians](System-use-case-specification-maintain-technicians)
+# System Use Cases Specification
 
-**UC03.** [Maintain clients](System-use-case-specification-maintain-clients)
+This document provides a detailed list of all system use cases with their corresponding user stories and specifications.
 
-**UC04.** [Maintain projects](System-use-case-specification-maintain-projects)
+## User Management
+- **UC01.** [Maintain user profile](System-use-case-specification-maintain-user-profile)
+- **UC02.** [Maintain technicians](System-use-case-specification-maintain-technicians)
+- **UC03.** [Maintain clients](System-use-case-specification-maintain-clients)
 
-**UC05.** [Access project location on the map](System-use-case-specification-access-project-location-on-the-map)
+## Project Management
+- **UC04.** [Maintain projects](System-use-case-specification-maintain-projects)
+- **UC05.** [Access project location on the map](System-use-case-specification-access-project-location-on-the-map)
 
-**UC06.** [Maintain environmental licenses](System-use-case-specification-maintain-environmental-licenses)
+## Documental Management
+- **UC06.** [Maintain environmental licenses](System-use-case-specification-maintain-environmental-licenses)
+- **UC07.** [Maintain conditionings](System-use-case-specification-maintain-conditionings)
+- **UC08.** [Maintain protocols](System-use-case-specification-maintain-protocols)
+- **UC09.** [Maintain official letters](System-use-case-specification-maintain-official-letters)
+- **UC10.** [Maintain complements](System-use-case-specification-maintain-complements)
+- **UC11.** [Receive email alert for documental expirations](System-use-case-specification-receive-email-alert-for-documental-expirations)
 
-**UC07.** [Maintain conditionings](System-use-case-specification-maintain-conditionings)
+## Commercial Management
+- **UC14.** [Maintain enterprise products](System-use-case-specification-maintain-enterprise-products)
+- **UC15.** [Maintain commercial proposals](System-use-case-specification-maintain-commercial-proposals)
+- **UC16.** [Generate and export commercial proposal](System-use-case-specification-generate-and-export-commercial-proposal)
+- **UC17.** [Change proposal status](System-use-case-specification-change-proposal-status)
 
-**UC08.** [Maintain protocols](System-use-case-specification-maintain-protocols)
+## System Administration
+- **UC13.** [Maintain system parameters](System-use-case-specification-maintain-system-parameters)
 
-**UC09.** [Maintain crafts](System-use-case-specification-maintain-crafts)
+## Financial Management
+- **UC18.** [Maintain financial transactions](System-use-case-specification-maintain-financial-transactions)
 
-**UC10.** [Maintain complements](System-use-case-specification-maintain-complements)
+## Notifications
 
-**UC11.** [Receive email notification](System-use-case-specification-receive-email-notification)
 
-**UC12.** [Expiration summary](System-use-case-specification-expiration)
+## Version Control
 
-**UC13.** [Maintain system parameters](System-use-case-maintain-system-parameters)
+| Version | Date | Author | Changes |
+|---------|------|--------|---------|
+| 1.0 | 2024-04-26 | System | Initial version |
 
-**UC14.** [Maintain enterprise products](System-use-case-maintain-enterprise-products)
+## Notes
+- Each use case is linked to its detailed specification document
+- Use cases are organized by functional area for better navigation
 
-**UC15.** [Maintain commercial proposals](System-use-case-maintain-commercial-proposals)
-
-**UC16.** [Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal)
-
-**UC17.** [Change proposal status](System-use-case-change-proposal-status)
-
-**UC18.** [Maintain financial transactions](System-use-case-maintain-financial-transactions)
+## Related Documents
+- [User Stories](User-stories)
+- [Business Rules](Business-rules)
+- [Requirements Traceability](Requirements-traceability)

@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC02 |
 | --- | --- |
 | **Use case** | Maintain technicians |
-| **Actor** | Administrator |
+| **Actors** | Administrator |
 | **Stakeholders and interests** | Consulting company: Ability to maintain information about the company's technicians. |
 | **Pre-conditions** | User is logged into the system as an administrator. |
 | **Minimum guarantees** | System prevents duplicate records. |

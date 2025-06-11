@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC17 |
 | --- | --- |
 | **Use case** | Change proposal status |
-| **Actor** | Administrator, Technician |
+| **Actors** | Administrator, Technician |
 | **Stakeholders and interests** | Consulting company: Ability to manage the status of commercial proposals effectively. |
 | **Pre-conditions** | User is logged into the system as an administrator or technician; <br> System has access to the list of commercial proposals. |
 | **Minimum guarantees** | System updates the proposal status without errors. |

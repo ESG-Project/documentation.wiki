@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC18 |
 | --- | --- |
 | **Use case** | Maintain financial transactions |
-| **Actor** | Finance Manager |
+| **Actors** | Finance Manager |
 | **Stakeholders and interests** | Consulting company: Ability to record and manage financial transactions such as receivables, received payments, and expenses. |
 | **Pre-conditions** | User is logged into the system as a finance manager; <br> System has access to relevant financial data storage. |
 | **Minimum guarantees** | System prevents invalid financial entries. |

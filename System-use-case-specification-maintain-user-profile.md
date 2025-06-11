@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC01 |
 | --- | --- |
 | **Use case** | Maintain user profile |
-| **Actor** | Administrator, Technician |
+| **Actors** | Administrator, Technician |
 | **Stakeholders and interests** | Consulting company: Ability to keep profile information up to date. |
 | **Pre-conditions** | User is registered in the system. |
 | **Minimum guarantees** | System prevents duplicate records. |

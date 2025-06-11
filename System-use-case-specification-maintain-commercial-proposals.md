@@ -1,7 +1,9 @@
+[← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases) / [System Use Cases Specification](System-use-cases-specification)
+
 | **Identification** | UC15 |
 | --- | --- |
 | **Use case** | Maintain commercial proposals for each client |
-| **Actor** | Administrator, Technician |
+| **Actors** | Administrator, Technician |
 | **Stakeholders and interests** | Consulting company: Ability to create, read, update, and delete detailed commercial proposals for each client. |
 | **Pre-conditions** | User is logged into the system as an administrator or technician; <br> System has access to relevant client and proposal data storage. |
 | **Minimum guarantees** | System prevents invalid proposal entries. |
