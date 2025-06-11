@@ -20,6 +20,7 @@ This document provides a detailed list of all system use cases with their corres
 - **UC09.** [Maintain official letters](System-use-case-specification-maintain-official-letters)
 - **UC10.** [Maintain complements](System-use-case-specification-maintain-complements)
 - **UC11.** [Receive email alert for documental expirations](System-use-case-specification-receive-email-alert-for-documental-expirations)
+- **UC12.** [View summary of upcoming and pending expirations](System-use-case-specification-expiration)
 
 ## Commercial Management
 - **UC14.** [Maintain enterprise products](System-use-case-specification-maintain-enterprise-products)

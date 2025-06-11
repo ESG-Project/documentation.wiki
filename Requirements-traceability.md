@@ -1,22 +1,93 @@
-* [Navigate to user stories](User-stories)
+[← Home](Home) / [Requirements](Requirements)
 
-| **User story** | **Specification** | **Prototypes** |
-| --- | --- | --- |
-| US01 | **UC01.** [Maintain user profile](System-use-case-specification-maintain-user-profile) | [Profile page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=6-7&t=IyIQECpnJ1wAWij5-4), [Profile edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=6-7&t=IyIQECpnJ1wAWij5-4) |
-| US02 | **UC02.** [Maintain technicians](System-use-case-specification-maintain-technicians) | [Techs list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=7-11&t=IyIQECpnJ1wAWij5-4), [Tech register page (profile)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=7-18&t=IyIQECpnJ1wAWij5-4), [Tech register page (address)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=8-21&t=IyIQECpnJ1wAWij5-4), [Tech edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=8-25&t=IyIQECpnJ1wAWij5-4) |
-| US03 | **UC03.** [Maintain clients](System-use-case-specification-maintain-clients) | [Clients list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=1-22&t=IyIQECpnJ1wAWij5-4), [Client register page (profile)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-28&t=IyIQECpnJ1wAWij5-4), [Client register page (address)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-31&t=IyIQECpnJ1wAWij5-4), [Client edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-31&t=IyIQECpnJ1wAWij5-4), [Client profile page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-37&t=IyIQECpnJ1wAWij5-4) |
-| US04 | **UC04.** [Maintain projects](System-use-case-specification-maintain-projects) | [Projects list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-37&t=IyIQECpnJ1wAWij5-4), [Project register page (id)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-46&t=IyIQECpnJ1wAWij5-4), [Project register page (address)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-50&t=IyIQECpnJ1wAWij5-4), [Project edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-56&t=IyIQECpnJ1wAWij5-4), [Project info page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-53&t=IyIQECpnJ1wAWij5-4) |
-| US05 | **UC05.** [Access project location on the map](System-use-case-specification-access-project-location-on-the-map) | [Project geolocation](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-53&t=IyIQECpnJ1wAWij5-4) |
-| US06 | **UC06.** [Maintain environmental licenses](System-use-case-specification-maintain-environmental-licenses) | [Licenses list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=17-62&t=lYZrkjimAV86QQ8i-4), [Enterprises all licenses list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=17-68&t=lYZrkjimAV86QQ8i-4), [License register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=17-65&t=lYZrkjimAV86QQ8i-4), [License edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=22-4&t=lYZrkjimAV86QQ8i-4) |
-| US07 | **UC07.** [Maintain conditionings](System-use-case-specification-maintain-conditionings) | [Conditionings list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=32-8&t=lYZrkjimAV86QQ8i-4), [Conditioning due dates list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-17&t=lYZrkjimAV86QQ8i-4), [Conditioning register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-11&t=lYZrkjimAV86QQ8i-4), [Conditioning edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-14&t=lYZrkjimAV86QQ8i-4) |
-| US08 | **UC08.** [Maintain protocols](System-use-case-specification-maintain-protocols) | [Protocols list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-23&t=lYZrkjimAV86QQ8i-4), [Enterprises all protocols list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-36&t=lYZrkjimAV86QQ8i-4), [Protocol register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-26&t=lYZrkjimAV86QQ8i-4), [Protocol edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-29&t=lYZrkjimAV86QQ8i-4) |
-| US09 | **UC09.** [Maintain crafts](System-use-case-specification-maintain-crafts) | [Crafts list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-33&t=lYZrkjimAV86QQ8i-4), [Enterprises all crafts list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-39&t=lYZrkjimAV86QQ8i-4), [Craft register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-42&t=lYZrkjimAV86QQ8i-4), [Craft edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-45&t=lYZrkjimAV86QQ8i-4) |
-| US10 | **UC10.** [Maintain complements](System-use-case-specification-maintain-complements) | [Complements list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-49&t=lYZrkjimAV86QQ8i-4), [Complement register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-52&t=lYZrkjimAV86QQ8i-4) |
-| US11 | **UC11.** [Receive email notification](System-use-case-specification-receive-email-notification) | [Notification via e-mail](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=35-62&t=lYZrkjimAV86QQ8i-4) |
-| US12 | **UC12.** [Expiration summary](System-use-case-specification-expiration) | No prototype available |
-| US13 | **UC13.** [Maintain system parameters](System-use-case-maintain-system-parameters) | No prototype available |
-| US14 | **UC14.** [Maintain enterprise products](System-use-case-maintain-enterprise-products) | No prototype available |
-| US15 | **UC15.** [Maintain commercial proposals](System-use-case-maintain-commercial-proposals) | No prototype available |
-| US16 | **UC16.** [Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal) | No prototype available |
-| US17 | **UC17.** [Change proposal status](System-use-case-change-proposal-status) | No prototype available |
-| US18 | **UC18.** [Maintain financial transactions](System-use-case-maintain-financial-transactions) | No prototype available |
+# Requirements Traceability
+
+This document provides a comprehensive mapping between user stories, system use cases, and their corresponding UI prototypes using UML principles. It serves as a central reference for tracking the implementation status of each requirement and its associated artifacts.
+
+## Overview
+The traceability matrix follows UML principles to show the relationships between:
+- User Stories (USxx) - Represented as Requirements
+- System Use Cases (UCxx) - Represented as Use Cases
+- UI Prototypes (Figma links) - Represented as Artifacts
+
+### Relationship Types
+- **Realization** (⟶): User Story is realized by Use Case
+- **Implementation** (⟹): Use Case is implemented by UI Prototype
+- **Dependency** (⟷): Related requirements that depend on each other
+
+## Traceability Matrix
+
+### User Management
+| **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
+| --- | --- | --- | --- |
+| US01 | ⟶ [UC01. Maintain user profile](System-use-case-specification-maintain-user-profile) | ⟹ [Profile page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=6-7&t=IyIQECpnJ1wAWij5-4), [Profile edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=6-7&t=IyIQECpnJ1wAWij5-4) | None |
+| US02 | ⟶ [UC02. Maintain technicians](System-use-case-specification-maintain-technicians) | ⟹ [Techs list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=7-11&t=IyIQECpnJ1wAWij5-4), [Tech register page (profile)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=7-18&t=IyIQECpnJ1wAWij5-4), [Tech register page (address)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=8-21&t=IyIQECpnJ1wAWij5-4), [Tech edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=8-25&t=IyIQECpnJ1wAWij5-4) | US01 |
+| US03 | ⟶ [UC03. Maintain clients](System-use-case-specification-maintain-clients) | ⟹ [Clients list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=1-22&t=IyIQECpnJ1wAWij5-4), [Client register page (profile)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-28&t=IyIQECpnJ1wAWij5-4), [Client register page (address)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-31&t=IyIQECpnJ1wAWij5-4), [Client edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-31&t=IyIQECpnJ1wAWij5-4), [Client profile page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-37&t=IyIQECpnJ1wAWij5-4) | US01, US02 |
+
+### Project Management
+| **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
+| --- | --- | --- | --- |
+| US04 | ⟶ [UC04. Maintain projects](System-use-case-specification-maintain-projects) | ⟹ [Projects list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-37&t=IyIQECpnJ1wAWij5-4), [Project register page (id)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-46&t=IyIQECpnJ1wAWij5-4), [Project register page (address)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-50&t=IyIQECpnJ1wAWij5-4), [Project edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-56&t=IyIQECpnJ1wAWij5-4), [Project info page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-53&t=IyIQECpnJ1wAWij5-4) | US03 |
+| US05 | ⟶ [UC05. Access project location on the map](System-use-case-specification-access-project-location-on-the-map) | ⟹ [Project geolocation](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-53&t=IyIQECpnJ1wAWij5-4) | US04 |
+
+### Documental Management
+| **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
+| --- | --- | --- | --- |
+| US06 | ⟶ [UC06. Maintain environmental licenses](System-use-case-specification-maintain-environmental-licenses) | ⟹ [Licenses list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=17-62&t=lYZrkjimAV86QQ8i-4), [Enterprises all licenses list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=17-68&t=lYZrkjimAV86QQ8i-4), [License register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=17-65&t=lYZrkjimAV86QQ8i-4), [License edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=22-4&t=lYZrkjimAV86QQ8i-4) | US04 |
+| US07 | ⟶ [UC07. Maintain conditionings](System-use-case-specification-maintain-conditionings) | ⟹ [Conditionings list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=32-8&t=lYZrkjimAV86QQ8i-4), [Conditioning due dates list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-17&t=lYZrkjimAV86QQ8i-4), [Conditioning register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-11&t=lYZrkjimAV86QQ8i-4), [Conditioning edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-14&t=lYZrkjimAV86QQ8i-4) | US06 |
+| US08 | ⟶ [UC08. Maintain protocols](System-use-case-specification-maintain-protocols) | ⟹ [Protocols list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-23&t=lYZrkjimAV86QQ8i-4), [Enterprises all protocols list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-36&t=lYZrkjimAV86QQ8i-4), [Protocol register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-26&t=lYZrkjimAV86QQ8i-4), [Protocol edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-29&t=lYZrkjimAV86QQ8i-4) | US04 |
+| US09 | ⟶ [UC09. Maintain crafts](System-use-case-specification-maintain-crafts) | ⟹ [Crafts list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-33&t=lYZrkjimAV86QQ8i-4), [Enterprises all crafts list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=33-39&t=lYZrkjimAV86QQ8i-4), [Craft register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-42&t=lYZrkjimAV86QQ8i-4), [Craft edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-45&t=lYZrkjimAV86QQ8i-4) | US04 |
+| US10 | ⟶ [UC10. Maintain complements](System-use-case-specification-maintain-complements) | ⟹ [Complements list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-49&t=lYZrkjimAV86QQ8i-4), [Complement register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=34-52&t=lYZrkjimAV86QQ8i-4) | US09 |
+| US11 | ⟶ [UC11. Receive email notification](System-use-case-specification-receive-email-notification) | ⟹ [Notification via e-mail](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=35-62&t=lYZrkjimAV86QQ8i-4) | US06, US07, US08, US09 |
+| US12 | ⟶ [UC12. Expiration summary](System-use-case-specification-expiration) | ⟹ No prototype available | US11 |
+
+### System Administration
+| **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
+| --- | --- | --- | --- |
+| US13 | ⟶ [UC13. Maintain system parameters](System-use-case-maintain-system-parameters) | ⟹ No prototype available | None |
+
+### Commercial Management
+| **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
+| --- | --- | --- | --- |
+| US14 | ⟶ [UC14. Maintain enterprise products](System-use-case-maintain-enterprise-products) | ⟹ No prototype available | US13 |
+| US15 | ⟶ [UC15. Maintain commercial proposals](System-use-case-maintain-commercial-proposals) | ⟹ No prototype available | US03, US14 |
+| US16 | ⟶ [UC16. Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal) | ⟹ No prototype available | US15 |
+| US17 | ⟶ [UC17. Change proposal status](System-use-case-change-proposal-status) | ⟹ No prototype available | US15 |
+
+### Financial Management
+| **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
+| --- | --- | --- | --- |
+| US18 | ⟶ [UC18. Maintain financial transactions](System-use-case-maintain-financial-transactions) | ⟹ No prototype available | None |
+
+## UML Relationship Legend
+
+### Realization (⟶)
+- Indicates that a User Story is realized by a Use Case
+- Shows the implementation relationship between requirements and use cases
+
+### Implementation (⟹)
+- Indicates that a Use Case is implemented by UI Prototypes
+- Shows the concrete implementation of use cases
+
+### Dependencies (⟷)
+- Shows which requirements depend on others
+- Helps identify implementation order and impact analysis
+
+## Version Control
+
+| Version | Date | Author | Changes |
+|---------|------|--------|---------|
+| 1.0 | 2024-04-26 | System | Initial version |
+
+## Notes
+- Each user story is mapped to its corresponding system use case using UML realization relationships
+- UI prototypes are linked where available using UML implementation relationships
+- Dependencies between requirements are explicitly shown
+- Missing prototypes indicate features still in development
+- Regular updates are made to reflect implementation progress
+
+## Related Documents
+- [User Stories](User-stories)
+- [System Use Cases](System-use-cases)
+- [Business Rules](Business-rules)
+- [System Use Cases Diagram](System-use-cases-diagram)
