@@ -19,15 +19,15 @@
 | 7. The user selects the save option | 8. The system validates all information and updates the profile data |
 | | 9. The system confirms the successful update of the profile |
 
-### Extensions
-#### **5a Invalid profile information**
+### Alternative Flows
+#### **2a Invalid profile information**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects invalid or missing information |
 | | 2. The system displays an error message to the user |
-| 3. The user corrects the information and resubmits | 4. The system validates the corrected information |
+| 3. The user corrects the information and resubmits | 4. The system validates the corrected information and returns to step 6 of the Main Success Scenario |
 
-#### **7a Password change**
+#### **3a Password change**
 | User Action | System Response |
 | --- | --- |
 | 1. The user enters a new password | 2. The system validates the password strength |
@@ -35,20 +35,19 @@
 | 4. The user confirms the new password | 5. The system updates the password |
 | | 6. The system confirms the password change |
 
-### Alternative Flows
-#### **3a User cancels the action**
-| User Action | System Response |
-| --- | --- |
-| 1. The user cancels the action | 2. The system returns to the profile view without making any changes |
-
-#### **7a.1 Password validation fails**
+#### **3a.2a Password validation fails**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects that the password does not meet security requirements |
 | | 2. The system displays an error message explaining the password requirements |
 | | 3. The system returns to the password change form |
 
-### Special Requirements
+#### **3b User cancels the action**
+| User Action | System Response |
+| --- | --- |
+| 1. The user cancels the action | 2. The system returns to the profile view without making any changes |
+
+## Special Requirements
 
 - **Profile Information**: Must include name, email, contact information, and other relevant personal details.
 - **Duplicate Prevention**: The system must check for existing users with similar information before saving.

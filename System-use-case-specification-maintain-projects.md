@@ -19,13 +19,13 @@
 | 7. The user selects the save option | 8. The system validates all information and saves the project data |
 | | 9. The system confirms the successful registration of the project |
 
-### Extensions
-#### **5a Invalid project information**
+### Alternative Flows
+#### **2a Invalid project information**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects invalid or missing information |
 | | 2. The system displays an error message to the user |
-| 3. The user corrects the information and resubmits | 4. The system validates the corrected information |
+| 3. The user corrects the information and resubmits | 4. The system validates the corrected information and returns to step 6 of the Main Success Scenario |
 
 #### **3a Edit project**
 | User Action | System Response |
@@ -43,20 +43,19 @@
 | | 5. The system removes the project data |
 | | 6. The system confirms the successful deletion of the project |
 
-### Alternative Flows
-#### **3c User cancels the action**
-| User Action | System Response |
-| --- | --- |
-| 1. The user cancels the action | 2. The system returns to the projects list without making any changes |
-
-#### **3b.1 Project cannot be deleted**
+#### **3b.4a Project cannot be deleted**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects that the project has associated records (e.g., tasks, documents) |
 | | 2. The system displays an error message explaining why the project cannot be deleted |
 | | 3. The system returns to the projects list |
 
-### Special Requirements
+#### **3c User cancels the action**
+| User Action | System Response |
+| --- | --- |
+| 1. The user cancels the action | 2. The system returns to the projects list without making any changes |
+
+## Special Requirements
 
 - **Project Information**: Must include name, description, start date, end date, status, and client association.
 - **Duplicate Prevention**: The system must check for existing projects with similar information before saving.
@@ -65,7 +64,5 @@
 - **Audit Trail**: The system must maintain a history of all changes made to project records.
 - **Soft Delete**: When a project is deleted, its information should be archived rather than permanently removed.
 - **Search Functionality**: The system must provide search and filter capabilities for the project list.
-- **Export Option**: The system must allow exporting project information to common formats (e.g., PDF, Excel).
 - **Status Management**: The system must support different project statuses (e.g., Planning, In Progress, Completed).
 - **Client Association**: Each project must be associated with a valid client.
-- **Timeline Tracking**: The system must track project timelines and milestones.

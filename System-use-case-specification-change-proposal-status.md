@@ -17,21 +17,27 @@
 | 3. The user clicks the button to change the status of a proposal to "APPROVED" or "REFUSED" | 4. The system validates the status change request |
 | | 5. The system updates the proposal status in the database |
 
-### Extensions
-#### **5a Invalid status change**
+### Alternative Flows
+#### **3a User cancels the status change**
+| User Action | System Response |
+| --- | --- |
+| 1. The user cancels the action | 2. The system returns to the proposals list without making any changes |
+
+#### **4a Invalid status change**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects an error in the status change |
 | | 2. The system displays an error message to the user |
+| 3. The user acknowledges the error | 4. The system returns to the proposals list |
 
-#### **5b Status changed to "REFUSED"**
+#### **5a Status changed to "REFUSED"**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system provides an option to duplicate all proposal data into a new, editable proposal |
 | 2a. The user confirms the duplication | 3a. The system creates a new proposal with the duplicated data |
 | 2b. The user declines the duplication | 3b. The system returns to the proposals list |
 
-#### **5c Status changed to "APPROVED"**
+#### **5b Status changed to "APPROVED"**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system asks the user if they want to link the proposal to an existing project or create a new one |
@@ -44,13 +50,7 @@
 | 6a. The user confirms navigation | 7a. The system navigates to the new or updated project page |
 | 6b. The user declines navigation | 7b. The system returns to the proposals list |
 
-### Alternative Flows
-#### **3a User cancels the status change**
-| User Action | System Response |
-| --- | --- |
-| 1. The user cancels the action | 2. The system returns to the proposals list without making any changes |
-
-### Special Requirements
+## Special Requirements
 
 - **Status Change Button**: There must be a button in the proposals list to change the status to "APPROVED" or "REFUSED".
 - **Non-Editable Proposals**: Once the status is altered, the proposal must no longer be editable.

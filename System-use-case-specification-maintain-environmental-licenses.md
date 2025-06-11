@@ -20,14 +20,7 @@
 | 7. The user selects the save option | 8. The system validates all information and saves the license data |
 | | 9. The system confirms the successful registration of the license |
 
-### Extensions
-#### **5a Invalid license information**
-| User Action | System Response |
-| --- | --- |
-| | 1. The system detects invalid or missing information |
-| | 2. The system displays an error message to the user |
-| 3. The user corrects the information and resubmits | 4. The system validates the corrected information |
-
+### Alternative Flows
 #### **3a Edit license**
 | User Action | System Response |
 | --- | --- |
@@ -44,20 +37,26 @@
 | | 5. The system removes the license data |
 | | 6. The system confirms the successful deletion of the license |
 
-### Alternative Flows
-#### **3c User cancels the action**
-| User Action | System Response |
-| --- | --- |
-| 1. The user cancels the action | 2. The system returns to the licenses list without making any changes |
-
-#### **3b.1 License cannot be deleted**
+#### **3b.4a License cannot be deleted**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects that the license has associated records (e.g., documents, conditions) |
 | | 2. The system displays an error message explaining why the license cannot be deleted |
 | | 3. The system returns to the licenses list |
 
-### Special Requirements
+#### **3c User cancels the action**
+| User Action | System Response |
+| --- | --- |
+| 1. The user cancels the action | 2. The system returns to the licenses list without making any changes |
+
+#### **5a Invalid license information**
+| User Action | System Response |
+| --- | --- |
+| | 1. The system detects invalid or missing information |
+| | 2. The system displays an error message to the user |
+| 3. The user corrects the information and resubmits | 4. The system validates the corrected information and returns to step 6 of the Main Success Scenario |
+
+## Special Requirements
 
 - **License Information**: Must include license number, type, issue date, expiration date, status, and project association.
 - **Duplicate Prevention**: The system must check for existing licenses with similar information before saving.
@@ -66,13 +65,10 @@
 - **Audit Trail**: The system must maintain a history of all changes made to license records.
 - **Soft Delete**: When a license is deleted, its information should be archived rather than permanently removed.
 - **Search Functionality**: The system must provide search and filter capabilities for the licenses list.
-- **Export Option**: The system must allow exporting license information to common formats (e.g., PDF, Excel).
-- **Status Management**: The system must support different license statuses (e.g., Active, Expired, Pending Renewal).
+- **Status Management**: The system must support different license statuses (Active, Expired, Pending Renewal).
 - **Project Association**: Each license must be associated with a valid project.
-- **Version Control**: The system must maintain version history of license documents.
 - **Document Management**: The system must support attaching and managing related documents.
 - **Notification System**: The system must notify users about upcoming license expirations and renewals.
 - **Renewal Process**: The system must support the license renewal process with appropriate workflows.
 - **Condition Tracking**: The system must track and manage license conditions and requirements.
 - **Compliance Monitoring**: The system must monitor license compliance status.
-- **Reporting**: The system must generate reports on license status and compliance.

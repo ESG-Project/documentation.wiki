@@ -20,13 +20,13 @@
 | 7. The user selects the save option | 8. The system validates all information and saves the technician data |
 | | 9. The system confirms the successful registration of the technician |
 
-### Extensions
-#### **5a Invalid technician information**
+### Alternative Flows
+#### **2a Invalid technician information**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects invalid or missing information |
 | | 2. The system displays an error message to the user |
-| 3. The user corrects the information and resubmits | 4. The system validates the corrected information |
+| 3. The user corrects the information and resubmits | 4. The system validates the corrected information and returns to step 6 of the Main Success Scenario |
 
 #### **3a Edit technician**
 | User Action | System Response |
@@ -44,20 +44,19 @@
 | | 5. The system removes the technician data |
 | | 6. The system confirms the successful deletion of the technician |
 
-### Alternative Flows
-#### **3c User cancels the action**
-| User Action | System Response |
-| --- | --- |
-| 1. The user cancels the action | 2. The system returns to the technicians list without making any changes |
-
-#### **3b.1 Technician cannot be deleted**
+#### **3b.4a Technician cannot be deleted**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects that the technician has associated records (e.g., projects, tasks) |
 | | 2. The system displays an error message explaining why the technician cannot be deleted |
 | | 3. The system returns to the technicians list |
 
-### Special Requirements
+#### **3c User cancels the action**
+| User Action | System Response |
+| --- | --- |
+| 1. The user cancels the action | 2. The system returns to the technicians list without making any changes |
+
+## Special Requirements
 
 - **Technician Information**: Must include name, contact information, specialization, certifications, and other relevant professional details.
 - **Duplicate Prevention**: The system must check for existing technicians with similar information before saving.

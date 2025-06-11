@@ -43,7 +43,7 @@
 | | 5. The system removes the client data |
 | | 6. The system confirms the successful deletion of the client |
 
-##### **3b.1 Client cannot be deleted**
+##### **3b.4a Client cannot be deleted**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects that the client has associated records (e.g., proposals, projects) |

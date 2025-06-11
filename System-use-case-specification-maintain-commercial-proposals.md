@@ -26,17 +26,17 @@
 | | 21. The system confirms the creation of the proposal to the user |
 
 ### Alternative Flows
+#### **3a User cancels the action**
+| User Action | System Response |
+| --- | --- |
+| 1. The user cancels the action | 2. The system returns to the proposals list without making any changes |
+
 #### **5a-17a Invalid input in any proposal section**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects invalid input in the current section |
 | | 2. The system displays an error message to the user |
 | 3. The user corrects the input and resubmits | 4. The system validates the corrected input |
-
-#### **3a User cancels the action**
-| User Action | System Response |
-| --- | --- |
-| 1. The user cancels the action | 2. The system returns to the proposals list without making any changes |
 
 #### **19a Invalid proposal data**
 | User Action | System Response |
@@ -56,3 +56,4 @@
 - **Auto-save**: The system should automatically save changes every 5 minutes to prevent data loss.
 - **Version Control**: The system must maintain a history of changes made to each proposal.
 - **Access Control**: Only authorized users can modify proposals based on their role and permissions.
+- **Search Functionality**: Users must be able to search and filter proposals by client, status, and date.

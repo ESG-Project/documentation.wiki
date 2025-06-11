@@ -19,13 +19,13 @@
 | 7. The user selects the save option | 8. The system validates all information and saves the official letter data |
 | | 9. The system confirms the successful registration of the official letter |
 
-### Extensions
-#### **5a Invalid official letter information**
+### Alternative Flows
+#### **2a Invalid official letter information**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects invalid or missing information |
 | | 2. The system displays an error message to the user |
-| 3. The user corrects the information and resubmits | 4. The system validates the corrected information |
+| 3. The user corrects the information and resubmits | 4. The system validates the corrected information and returns to step 6 of the Main Success Scenario |
 
 #### **3a Edit official letter**
 | User Action | System Response |
@@ -43,20 +43,19 @@
 | | 5. The system removes the official letter data |
 | | 6. The system confirms the successful deletion of the official letter |
 
-### Alternative Flows
-#### **3c User cancels the action**
-| User Action | System Response |
-| --- | --- |
-| 1. The user cancels the action | 2. The system returns to the official letters list without making any changes |
-
-#### **3b.1 Official letter cannot be deleted**
+#### **3b.4a Official letter cannot be deleted**
 | User Action | System Response |
 | --- | --- |
 | | 1. The system detects that the official letter has associated records (e.g., responses, attachments) |
 | | 2. The system displays an error message explaining why the official letter cannot be deleted |
 | | 3. The system returns to the official letters list |
 
-### Special Requirements
+#### **3c User cancels the action**
+| User Action | System Response |
+| --- | --- |
+| 1. The user cancels the action | 2. The system returns to the official letters list without making any changes |
+
+## Special Requirements
 
 - **Official Letter Information**: Must include title, content, sender, recipient, dates, and project association.
 - **Duplicate Prevention**: The system must check for existing official letters with similar information before saving.
@@ -65,12 +64,7 @@
 - **Audit Trail**: The system must maintain a history of all changes made to official letter records.
 - **Soft Delete**: When an official letter is deleted, its information should be archived rather than permanently removed.
 - **Search Functionality**: The system must provide search and filter capabilities for the official letters list.
-- **Export Option**: The system must allow exporting official letters to common formats (e.g., PDF, Word).
 - **Status Management**: The system must support different official letter statuses (e.g., Draft, Sent, Received).
 - **Project Association**: Each official letter must be associated with a valid project.
-- **Version Control**: The system must maintain version history of official letter documents.
 - **Document Management**: The system must support attaching and managing related documents.
 - **Notification System**: The system must notify relevant users about official letter changes and updates.
-- **Template System**: The system must support creating and using templates for official letters.
-- **Response Tracking**: The system must track responses to official letters.
-- **Digital Signature**: The system must support digital signatures for official letters.
