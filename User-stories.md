@@ -88,6 +88,20 @@ As a [role], I want to [action] so that [benefit]
 |---|---|---|---|
 | US35 | As a technician, I want to view a dashboard with general statistical data about projects. | Pending | Incremental |
 
+## Unspecified Epics
+
+| **ID** | **User Story** | **Status** | **Classification** |
+|---|---|---|---|
+| US25 | As a technician, I want to maintain feasibility studies for each project. | Pending | Evolution |
+| US26 | As a technician, I want to maintain forest management for each project. | Pending | Evolution |
+| US27 | As a technician, I want to maintain flora survey and monitoring for each project. | Pending | Evolution |
+| US28 | As a technician, I want to maintain fauna survey and monitoring for each project. | Pending | Evolution |
+| US29 | As a technician, I want to maintain documents for each project through links to an external public repository. | Pending | Evolution |
+| US30 | As a technician, I want to maintain photographic records for each project. | Pending | Evolution |
+| US31 | As a technician, I want to maintain Waste Transport Manifest (MTR) for each project. | Pending | Evolution |
+| US32 | As a technician, I want to maintain topography for each project. | Pending | Evolution |
+| US34 | As **a** technician, I want to maintain inspections for each project. | Pending | Evolution |
+
 ---
 
 ## Related Documents
