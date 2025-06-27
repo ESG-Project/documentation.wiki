@@ -44,7 +44,7 @@ The traceability matrix follows UML principles to show the relationships between
 ### System Administration
 | **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
 | --- | --- | --- | --- |
-| US13 | ⟶ [UC13. Maintain system parameters](System-use-case-specification-maintain-system-parameters) | ⟹ No prototype available | None |
+| US13 | ⟶ [UC13. Maintain system parameters](System-use-case-specification-maintain-system-parameters) | ⟹ [Parameters list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=618-5058&t=odIKFzXmuvwrW2g3-4), [Parameters register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=618-5071&t=odIKFzXmuvwrW2g3-4), [Parameters edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=618-5068&t=odIKFzXmuvwrW2g3-4) | None |
 
 ### Commercial Management
 | **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
