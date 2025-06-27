@@ -27,7 +27,9 @@ The traceability matrix follows UML principles to show the relationships between
 ### Project Management
 | **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
 | --- | --- | --- | --- |
-| US04 | ⟶ [UC04. Maintain projects](System-use-case-specification-maintain-projects) | ⟹ [Projects list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-37&t=IyIQECpnJ1wAWij5-4), [Project register page (id)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-46&t=IyIQECpnJ1wAWij5-4), [Project register page (address)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-50&t=IyIQECpnJ1wAWij5-4), [Project edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-56&t=IyIQECpnJ1wAWij5-4), [Project info page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-53&t=IyIQECpnJ1wAWij5-4) | US03 |
+| US04 | ⟶ [UC04. Maintain projects](System-use-case-specification-maintain-projects) | ⟹ [Projects list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=11-37&t=IyIQECpnJ1wAWij5-4), [Project register page (id)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-46&t=IyIQECpnJ1wAWij5-4), [Project register page (address)](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-50&t=IyIQECpnJ1wAWij5-4), [Project edit page]
+(https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=587-5194&t=Iw6FLEvSAdwCrM7P-4), [Project edit page 2]
+(https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-56&t=IyIQECpnJ1wAWij5-4), [Project info page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-53&t=IyIQECpnJ1wAWij5-4) | US03 |
 | US05 | ⟶ [UC05. Access project location on the map](System-use-case-specification-access-project-location-on-the-map) | ⟹ [Project geolocation](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=13-53&t=IyIQECpnJ1wAWij5-4) | US04 |
 
 ### Documental Management
