@@ -44,20 +44,20 @@ The traceability matrix follows UML principles to show the relationships between
 ### System Administration
 | **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
 | --- | --- | --- | --- |
-| US13 | ⟶ [UC13. Maintain system parameters](System-use-case-maintain-system-parameters) | ⟹ No prototype available | None |
+| US13 | ⟶ [UC13. Maintain system parameters](System-use-case-specification-maintain-system-parameters) | ⟹ No prototype available | None |
 
 ### Commercial Management
 | **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
 | --- | --- | --- | --- |
-| US14 | ⟶ [UC14. Maintain enterprise products](System-use-case-maintain-enterprise-products) | ⟹ No prototype available | US13 |
-| US15 | ⟶ [UC15. Maintain commercial proposals](System-use-case-maintain-commercial-proposals) | ⟹ No prototype available | US03, US14 |
-| US16 | ⟶ [UC16. Generate and export commercial proposal](System-use-case-generate-and-export-commercial-proposal) | ⟹ No prototype available | US15 |
-| US17 | ⟶ [UC17. Change proposal status](System-use-case-change-proposal-status) | ⟹ No prototype available | US15 |
+| US14 | ⟶ [UC14. Maintain enterprise products](System-use-case-specification-maintain-enterprise-products) | ⟹ No prototype available | US13 |
+| US15 | ⟶ [UC15. Maintain commercial proposals](System-use-case-specification-maintain-commercial-proposals) | ⟹ No prototype available | US03, US14 |
+| US16 | ⟶ [UC16. Generate and export commercial proposal](System-use-case-specification-generate-and-export-commercial-proposal) | ⟹ No prototype available | US15 |
+| US17 | ⟶ [UC17. Change proposal status](System-use-case-specification-change-proposal-status) | ⟹ No prototype available | US15 |
 
 ### Financial Management
 | **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
 | --- | --- | --- | --- |
-| US18 | ⟶ [UC18. Maintain financial transactions](System-use-case-maintain-financial-transactions) | ⟹ No prototype available | None |
+| US18 | ⟶ [UC18. Maintain financial transactions](System-use-case-specification-maintain-financial-transactions) | ⟹ No prototype available | None |
 
 ## UML Relationship Legend
 
