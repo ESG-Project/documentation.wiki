@@ -49,7 +49,7 @@ The traceability matrix follows UML principles to show the relationships between
 ### Commercial Management
 | **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
 | --- | --- | --- | --- |
-| US14 | ⟶ [UC14. Maintain enterprise products](System-use-case-specification-maintain-enterprise-products) | ⟹ No prototype available | US13 |
+| US14 | ⟶ [UC14. Maintain enterprise products](System-use-case-specification-maintain-enterprise-products) | ⟹ [Products list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=623-5033&t=OeMBtaSr5G6yWuCu-4), [Products register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=623-5034&t=OeMBtaSr5G6yWuCu-4), [Products edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=623-5036&t=OeMBtaSr5G6yWuCu-4) | US13 |
 | US15 | ⟶ [UC15. Maintain commercial proposals](System-use-case-specification-maintain-commercial-proposals) | ⟹ No prototype available | US03, US14 |
 | US16 | ⟶ [UC16. Generate and export commercial proposal](System-use-case-specification-generate-and-export-commercial-proposal) | ⟹ No prototype available | US15 |
 | US17 | ⟶ [UC17. Change proposal status](System-use-case-specification-change-proposal-status) | ⟹ No prototype available | US15 |
