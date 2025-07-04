@@ -57,7 +57,7 @@ The traceability matrix follows UML principles to show the relationships between
 ### Financial Management
 | **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
 | --- | --- | --- | --- |
-| US18 | ⟶ [UC18. Maintain financial transactions](System-use-case-specification-maintain-financial-transactions) | ⟹ No prototype available | None |
+| US18 | ⟶ [UC18. Maintain financial transactions](System-use-case-specification-maintain-financial-transactions) | ⟹ [Financial management list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=256-10981&t=Y6sPI4bTeTQeGoJL-4), [Financial management register income page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=645-5026&t=Y6sPI4bTeTQeGoJL-4), [Financial management register expenditure page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=645-5029&t=Y6sPI4bTeTQeGoJL-4), [Financial management details  and edit income page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=645-5032&t=Y6sPI4bTeTQeGoJL-4), [Financial management details and edit expenditure page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=645-5035&t=Y6sPI4bTeTQeGoJL-4) | None |
 
 ## UML Relationship Legend
 
