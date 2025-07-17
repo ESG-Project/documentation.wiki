@@ -27,7 +27,7 @@ As a [role], I want to [action] so that [benefit]
 | **ID** | **User Story** | **Status** | **Classification** |
 |---|---|---|---|
 | US01 | As a user, I want to access and maintain my profile. | Completed | MVP |
-| US02 | As an admin, I want to maintain technicians in my company. | Completed | MVP |
+| US02 | As an admin, I want to maintain users in my company. | Completed | MVP |
 | US03 | As a technician, I want to maintain clients in my company. | Completed | MVP |
 
 ## Project Management
