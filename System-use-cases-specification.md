@@ -6,7 +6,7 @@ This document provides a detailed list of all system use cases with their corres
 
 ## User Management
 - **UC01.** [Maintain user profile](System-use-case-specification-maintain-user-profile)
-- **UC02.** [Maintain users](System-use-case-specification-maintain-techinicians)
+- **UC02.** [Maintain users](System-use-case-specification-maintain-technicians)
 - **UC03.** [Maintain clients](System-use-case-specification-maintain-clients)
 
 ## Project Management
