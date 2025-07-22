@@ -53,12 +53,12 @@ As a [role], I want to [action] so that [benefit]
 | **ID** | **User Story** | **Status** | **Classification** |
 |---|---|---|---|
 | US13 | As an admin, I want to maintain system parameters (e.g., vehicle fuel consumption, gasoline price, tax rate). | Completed | Product |
+| US14 | As an admin, I want to maintain products offered by the company for commercial proposal completion. | Completed | Product |
 
 ## Commercial Management
 
 | **ID** | **User Story** | **Status** | **Classification** |
 |---|---|---|---|
-| US14 | As an admin, I want to maintain products offered by the company for commercial proposal completion. | Completed | Product |
 | US15 | As a technician, I want to maintain commercial proposals for each client. | Completed | Product |
 | US16 | As a technician, I want to generate a commercial proposal document for each proposal to be sent to the client. | Completed | Product |
 | US17 | As a technician, I want to mark commercial proposals as accepted or rejected. | Completed | Product |
