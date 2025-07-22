@@ -49,12 +49,6 @@ As a [role], I want to [action] so that [benefit]
 | US11 | As a technician, I want to receive email notifications about upcoming and pending deadlines related to my company's projects. | Completed | MVP |
 | US12 | As a technician, I want to view a summary of upcoming and pending deadlines in the system. | Completed | Product |
 
-## Phytosociological Analysis
-
-| **ID** | **User Story** | **Status** | **Classification** |
-|---|---|---|---|
-| US24 | As a technician, I want to perform phytosociological analysis for each project. | Pending | Product |
-
 ## Commercial Management
 
 | **ID** | **User Story** | **Status** | **Classification** |
@@ -76,11 +70,11 @@ As a [role], I want to [action] so that [benefit]
 | US22 | As a finance manager, I want to access financial information for a specific project. | Pending | Product |
 | US23 | As a finance manager, I want to generate financial transactions for each accepted commercial proposal. | Pending | Product |
 
-## Communication & Collaboration
+## Phytosociological Analysis
 
 | **ID** | **User Story** | **Status** | **Classification** |
 |---|---|---|---|
-| US33 | As a technician, I want to exchange messages through the system. | Pending | Evolution |
+| US24 | As a technician, I want to perform phytosociological analysis for each project. | Pending | Product |
 
 ## Dashboard & Analytics
 
@@ -101,6 +95,7 @@ As a [role], I want to [action] so that [benefit]
 | As a technician, I want to maintain Waste Transport Manifest (MTR) for each project. | Pending | Evolution |
 | As a technician, I want to maintain topography for each project. | Pending | Evolution |
 | As **a** technician, I want to maintain inspections for each project. | Pending | Evolution |
+| As a technician, I want to exchange messages through the system. | Pending | Evolution |
 
 ---
 
