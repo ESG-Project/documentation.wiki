@@ -25,6 +25,7 @@ This document provides a detailed list of all system use cases with their corres
 ## System Administration
 - **UC13.** [Maintain system parameters](System-use-case-specification-maintain-system-parameters)
 - **UC14.** [Maintain enterprise products](System-use-case-specification-maintain-enterprise-products)
+- **UC19.** [Maintain enterprise product types](System-use-case-specification-maintain-enterprise-product-types)
 
 ## Commercial Management
 - **UC15.** [Maintain commercial proposals](System-use-case-specification-maintain-commercial-proposals)
