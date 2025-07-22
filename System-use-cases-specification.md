@@ -22,20 +22,19 @@ This document provides a detailed list of all system use cases with their corres
 - **UC11.** [Receive email alert for documental expirations](System-use-case-specification-receive-email-alert-for-documental-expirations)
 - **UC12.** [View summary of upcoming and pending expirations](System-use-case-specification-expiration)
 
-## Commercial Management
+## System Administration
+- **UC13.** [Maintain system parameters](System-use-case-specification-maintain-system-parameters)
 - **UC14.** [Maintain enterprise products](System-use-case-specification-maintain-enterprise-products)
+
+## Commercial Management
 - **UC15.** [Maintain commercial proposals](System-use-case-specification-maintain-commercial-proposals)
 - **UC16.** [Generate and export commercial proposal](System-use-case-specification-generate-and-export-commercial-proposal)
 - **UC17.** [Change proposal status](System-use-case-specification-change-proposal-status)
-
-## System Administration
-- **UC13.** [Maintain system parameters](System-use-case-specification-maintain-system-parameters)
 
 ## Financial Management
 - **UC18.** [Maintain financial transactions](System-use-case-specification-maintain-financial-transactions)
 
 ## Notifications
-
 
 ## Version Control
 
