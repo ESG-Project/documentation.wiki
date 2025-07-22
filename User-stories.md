@@ -54,6 +54,8 @@ As a [role], I want to [action] so that [benefit]
 |---|---|---|---|
 | US13 | As an admin, I want to maintain system parameters (e.g., vehicle fuel consumption, gasoline price, tax rate). | Completed | Product |
 | US14 | As an admin, I want to maintain products offered by the company for commercial proposal completion. | Completed | Product |
+| US25 | As an admin, I want to maintain product types offered by the company for commercial proposal completion. | Completed | Product |
+
 
 ## Commercial Management
 
