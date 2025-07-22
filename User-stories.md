@@ -70,17 +70,17 @@ As a [role], I want to [action] so that [benefit]
 | US22 | As a finance manager, I want to access financial information for a specific project. | Pending | Product |
 | US23 | As a finance manager, I want to generate financial transactions for each accepted commercial proposal. | Pending | Product |
 
-## Phytosociological Analysis
-
-| **ID** | **User Story** | **Status** | **Classification** |
-|---|---|---|---|
-| US24 | As a technician, I want to perform phytosociological analysis for each project. | Pending | Product |
-
 ## Dashboard & Analytics
 
 | **ID** | **User Story** | **Status** | **Classification** |
 |---|---|---|---|
-| US35 | As a technician, I want to view a dashboard with general statistical data about projects. | Pending | Incremental |
+| US24 | As a technician, I want to view a dashboard with general statistical data about projects. | Pending | Incremental |
+
+## Phytosociological Analysis
+
+| **ID** | **User Story** | **Status** | **Classification** |
+|---|---|---|---|
+| USXX | As a technician, I want to perform phytosociological analysis for each project. | Pending | Product |
 
 ## Unspecified Epics
 
