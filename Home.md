@@ -14,6 +14,8 @@ Suassu is a comprehensive environmental management system designed to streamline
 - [System Use Cases](System-use-cases)
   - [System Use Cases Diagram](System-use-cases-diagram)
   - [System Use Cases Specification](System-use-cases-specification)
+- [Test Cases](Test-cases)
+  - [Test Cases Specification](Test-cases-specification)
 
 ### 2. [Business Model](Business-model)
 - [Business Process Diagram](Business-process-diagram)
