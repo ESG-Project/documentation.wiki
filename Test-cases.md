@@ -1,6 +1,6 @@
 [← Home](Home) / [Requirements](Requirements)
 
-This document provides a comprehensive overview of the test cases, covering all system modules and use cases.
+This document provides a comprehensive overview of the test cases.
 
 ## Overview
 Test cases are structurally developed cases that define what should be tested in a system and how the test will be executed.
