@@ -5,5 +5,5 @@
 This document provides a detailed list of all test cases from Use Case 15.
 
 **TC-UC15-01.**[Display list of proposals for selected client](TC-UC15-01)
-
+**TC-UC15-02.**[Open proposal creation form](TC-UC15-02)
 
