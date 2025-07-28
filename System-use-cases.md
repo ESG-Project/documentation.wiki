@@ -60,4 +60,5 @@ Each use case is documented in a separate file following this structure:
 ## Related Documents
 - [User Stories](User-stories)
 - [Business Rules](Business-rules)
+- [Test Cases](Test-cases)
 - [Requirements Traceability](Requirements-traceability)
