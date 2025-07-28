@@ -30,3 +30,4 @@ Each test case is documented in a separate file following this structure:
 
 ## Related Documents
 - [System use Cases](System-use-cases)
+- [Requirements Traceability](Requirements-traceability)
