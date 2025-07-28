@@ -7,6 +7,8 @@
   * [System Use Cases Diagram](System-use-cases-diagram)
   * [System Use Cases Specification](System-use-cases-specification)
 * [Requirements Traceability](Requirements-traceability)
+* [Test Cases](Test-cases)
+  * [Test Cases Specification](Test-cases-specification)
 
 ## Business Model
 * [Business Process Diagram](Business-process-diagram)
