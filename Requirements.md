@@ -27,6 +27,12 @@ This section contains all the requirements documentation for the Suassu environm
    - Change impact analysis
    - Testing coverage tracking
 
+5. [Test Cases](Test-cases)
+   - Tests from Use Cases
+   - Definition of what should be tested in the system and how the test will be executed
+   - [Test Cases Specification](Test-cases-specification)
+
+
 ## Requirements Management
 
 ### Version Control
