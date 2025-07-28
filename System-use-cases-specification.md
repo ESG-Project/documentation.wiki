@@ -1,7 +1,5 @@
 [← Home](Home) / [Requirements](Requirements) / [System Use Cases](System-use-cases)
 
-# System Use Cases Specification
-
 This document provides a detailed list of all system use cases with their corresponding user stories and specifications.
 
 ## User Management
