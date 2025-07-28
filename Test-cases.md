@@ -16,10 +16,9 @@ Each test case is documented in a separate file following this structure:
 
 | Element                 | Description                                                                |
 |-------------------------|----------------------------------------------------------------------------|
-| **ID**                  | TCXXX                                                                        |
+| **ID**                  | TC-UCXX-XX (ID with Use Case related and the number of the Test Case)        |
 | **Title**               | [Short and clear title]                                                |
-| **Objective**           | [Purpose of this test case]       |
-| **Related Use Case**    |  [ID(s) and name(s) of related use cases]                                                      |
+| **Objective**           | [Purpose of this test case]       |                                                 |
 | **Preconditions**       | [Conditions that must be met before test execution]                     |
 | **Test Steps** / **Input Data**          |  1. [Step one] / Input value <br>2. [Step two] / Input value<br>...    |
 | **Expected Result**     | [Expected behavior of the system]               |
