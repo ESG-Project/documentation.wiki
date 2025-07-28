@@ -21,8 +21,7 @@ Each test case is documented in a separate file following this structure:
 | **Objective**           | [Purpose of this test case]       |
 | **Related Use Case**    |  [ID(s) and name(s) of related use cases]                                                      |
 | **Preconditions**       | [Conditions that must be met before test execution]                     |
-| **Test Steps**          |  1. [Step one]<br>2. [Step two]<br>...    |
-| **Input Data**          | [List of input values used in the test]                                        |
+| **Test Steps** / **Input Data**          |  1. [Step one] / Input value <br>2. [Step two] / Input value<br>...    |
 | **Expected Result**     | [Expected behavior of the system]               |
 | **Acceptance Criteria** | [How to determine if the test passed or failed]                          |
 | **Postconditions**      | [State of the system after the test execution]              |
