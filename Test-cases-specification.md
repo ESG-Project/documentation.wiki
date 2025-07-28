@@ -5,11 +5,11 @@
 This document provides a detailed list of all system use cases with their corresponding test cases.
 
 ## User Management
-| Use Case                   | Code | Test Cases          |
-|------------------------------|--------|------------------------|
-| Maintain user profile | [UC01](System-use-case-specification-maintain-user-profile) | [Test cases-UC01](Test-cases-UC01)
-| Maintain users | [UC02](System-use-case-specification-maintain-users) | [Test cases-UC02](Test-cases-UC02)
-| Maintain clients | [UC03](System-use-case-specification-maintain-clients) | [Test cases-UC03](Test-cases-UC03)
+| Test cases | Description | Related use case |
+|---|---|---|
+| [Test cases UC01](Test-cases-UC01) | Maintain user profile | [UC01](System-use-case-specification-maintain-user-profile) | 
+| [Test cases UC02](Test-cases-UC02) | Maintain users | [UC02](System-use-case-specification-maintain-users) | 
+| [Test cases UC03](Test-cases-UC03) | Maintain clients | [UC03](System-use-case-specification-maintain-clients) | 
 
 ## Project Management
 | Use Case                   | Code| Test Cases          |
