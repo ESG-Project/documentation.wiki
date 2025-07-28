@@ -45,24 +45,7 @@ This document provides a detailed list of all system use cases with their corres
 |------------------------------|--------|------------------------|
 | Maintain financial transactions | [UC18](System-use-case-specification-maintain-financial-transactions) | [Test cases-UC18](Test-cases-UC18)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Related Documents
+- [Test Cases](Test-cases)
+- [System Use Cases](System-use-cases)
+- [Requirements Traceability](Requirements-traceability)
