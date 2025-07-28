@@ -7,7 +7,9 @@ This document provides a detailed list of all test cases from Use Case 15.
 **TC-UC15-01.**[Display list of proposals for selected client](TC-UC15-01)                                                                                            
 **TC-UC15-02.**[Open proposal creation form](TC-UC15-02)                                                                                
 **TC-UC15-03.**[Validate basic proposal information (title)](TC-UC15-03)                                                                                             
-**TC-UC15-04.**[Validate proposal objectives input](TC-UC15-04)                                                                                             
+**TC-UC15-04.**[Validate proposal objectives input](TC-UC15-04)                                                                                           
+**TC-UC15-05.**[Validate product selection from investment list](TC-UC15-05)                                                                                             
+                                                                                             
 
 
 
