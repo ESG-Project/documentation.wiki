@@ -1,7 +1,5 @@
 [← Home](Home) / [Requirements](Requirements) / [Test cases](Test-cases)
 
-# Test Cases Specification
-
 This document provides a detailed list of all system use cases with their corresponding test cases.
 
 ## User Management
