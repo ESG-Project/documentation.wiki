@@ -29,5 +29,5 @@ Each test case is documented in a separate file following this structure:
 - Each Test case has its own detailed specification document
 
 ## Related Documents
-- [System use Cases](System-use-cases)
+- [System Use Cases](System-use-cases)
 - [Requirements Traceability](Requirements-traceability)
