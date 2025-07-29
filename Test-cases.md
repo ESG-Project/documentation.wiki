@@ -18,11 +18,14 @@ Each test case is documented in a separate file following this structure:
 | **Title**               | [Short and clear title]                                                |
 | **Objective**           | [Purpose of this test case]       |                                                 |
 | **Preconditions**       | [Conditions that must be met before test execution]                     |
-| **Test Steps** / **Input Data**          |  1. [Step one] / Input value <br>2. [Step two] / Input value<br>...    |
-| **Expected Result**     | [Expected behavior of the system]               |
 | **Acceptance Criteria** | [How to determine if the test passed or failed]                          |
 | **Postconditions**      | [State of the system after the test execution]              |
-| **Last Updated**         | [Date of last update]       
+| **Last Updated**         | [Date of last update] |
+
+| Step | Description | Input data | Expected result |
+|------|-------------|------------|----------------|
+| **1** | [Step one]  | Input value | [Expected behavior of the system]   |
+| **2** |  [Step two]| Input value | [Expected behavior of the system]   |     
 
 ## Notes
 - Test cases should be clear, unambiguous, and testable
