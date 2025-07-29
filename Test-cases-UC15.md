@@ -1,6 +1,6 @@
 [← Home](Home) / [Requirements](Requirements) / [Test cases](Test-cases) / [Test cases specification](Test-cases-specification)
 
-This document provides a detailed list of all test cases from Use Case 15.
+This document provides a detailed list of all test cases from Use Case 15. They validate the complete process of creating, editing, and saving commercial proposals for clients. Besides that, they cover both typical user interactions (such as selecting products, setting payment terms, and entering objectives) and system validations (such as required fields, date constraints, and invalid inputs).
 
 * **TC-UC15-01.** [Display list of proposals for selected client](TC-UC15-01)                                                                                            
 * **TC-UC15-02.** [Open proposal creation form](TC-UC15-02)                                                                                
