@@ -1,6 +1,6 @@
 [← Home](Home) / [Requirements](Requirements) / [Test cases](Test-cases) / [Test cases specification](Test-cases-specification)
 
-## Test cases- User Case 15
+## Test cases User Case 15
 
 This document provides a detailed list of all test cases from Use Case 15. They validate the complete process of creating, editing, and saving commercial proposals for clients. Besides that, they cover both typical user interactions (such as selecting products, setting payment terms, and entering objectives) and system validations (such as required fields, date constraints, and invalid inputs).
 
