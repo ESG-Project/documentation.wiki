@@ -1,4 +1,4 @@
-[← Home](Home) / [Requirements](Requirements] / [Business Rules](Business-rules)
+[← Home](Home) / [Requirements](Requirements) / [Business Rules](Business-rules)
 
 This business rule defines the process for administrators to approve or reject specimen data change requests, ensuring data integrity and user notification.
 
