@@ -13,8 +13,7 @@
 ## Main Success Scenario
 | User Action | System Response |
 | --- | --- |
-| 1. This use case begins when the user, from the Phytosociological Analysis overview, selects the "Species Data" option/tab. | 2. The system verifies that the current Phytosociological Analysis is active and selected. |
-| | 3. The system loads and displays the interface for managing and adding specimens linked to the selected Analysis. This interface provides options to add, view, request changes, and import specimens in batch. |
+| 1. This use case begins when the user, from the Phytosociological Analysis overview, selects the "Species Data" option/tab. | 2. The system verifies that the current Phytosociological Analysis is active and selected. | 3. The system loads and displays the interface for managing and adding specimens linked to the selected Analysis. This interface provides options to add, view, request changes, and import specimens in batch. |
 
 ### Alternative Flows
 #### **2a. No Active Analysis Selected**
