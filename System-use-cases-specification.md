@@ -34,7 +34,7 @@ This document provides a detailed list of all system use cases with their corres
 - **UC18.** [Maintain financial transactions](System-use-case-specification-maintain-financial-transactions)
 
 ## Phytosociological Analyses
-- **UC19.** [Create New Phytosociological Analysis](System-use-case-specification-maintain-phytosociological-analysis
+- **UC19.** [Create New Phytosociological Analysis](System-use-case-specification-maintain-phytosociological-analysis)
 
 ## Notifications
 
