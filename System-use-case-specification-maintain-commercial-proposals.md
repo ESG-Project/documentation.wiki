@@ -16,7 +16,7 @@
 | 1. This use case begins when the user selects a client to manage proposals | 2. The system displays the list of commercial proposals for the selected client |
 | 3. The user selects to create a new proposal | 4. The system displays the proposal creation form |
 | 5. The user enters the general information of the proposal (e.g., title) | 6. The system validates the input |
-| 7. The user enters the adress of the proposal(CEP and, optionally, number, complement, latitude and longitude) | 8. The system validates the adress | 
+| 7. The user enters the adress of the proposal(Código de Endereçamento Postal(CEP) and, optionally, number, complement, latitude and longitude) | 8. The system validates the adress | 
 | 9. The user fills in the list of objectives | 10. The system validates the objectives |
 | 11. The user specifies the list of investments by selecting products offered by the company or creating a new one and defining a value for each product | 12. The system validates the investment list |
 | 13. The user defines the payment terms, including down payment, installment options, or a customized payment plan | 14. The system validates the payment terms |
