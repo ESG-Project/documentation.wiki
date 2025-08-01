@@ -16,14 +16,15 @@
 | 1. This use case begins when the user selects a client to manage proposals | 2. The system displays the list of commercial proposals for the selected client |
 | 3. The user selects to create a new proposal | 4. The system displays the proposal creation form |
 | 5. The user enters the general information of the proposal (e.g., title) | 6. The system validates the input |
-| 7. The user fills in the list of objectives | 8. The system validates the objectives |
-| 9. The user specifies the list of investments by selecting products offered by the company and defining a value for each product | 10. The system validates the investment list |
-| 11. The user defines the payment terms, including down payment, installment options, or a customized payment plan | 12. The system validates the payment terms |
-| 13. The user sets the timelines for the start and end of activities for each deliverable product | 14. The system validates the timelines |
-| 15. The user adds a descriptive text about exclusions | 16. The system validates the exclusions text |
-| 17. The user lists documentation items | 18. The system validates the documentation list |
-| 19. The user saves the proposal | 20. The system validates all input and saves the proposal details in the database |
-| | 21. The system confirms the creation of the proposal to the user |
+| 7. The user enters the adress of the proposal | 8. The system validates the adress | 
+| 9. The user fills in the list of objectives | 10. The system validates the objectives |
+| 11. The user specifies the list of investments by selecting products offered by the company or creating a new one and defining a value for each product | 12. The system validates the investment list |
+| 13. The user defines the payment terms, including down payment, installment options, or a customized payment plan | 14. The system validates the payment terms |
+| 15. The user sets the timelines for the start and end of activities for each deliverable product | 16. The system validates the timelines |
+| 17. The user adds a descriptive text about exclusions | 18. The system validates the exclusions text |
+| 19. The user lists documentation items | 20. The system validates the documentation list |
+| 21. The user saves the proposal | 22. The system validates all input and saves the proposal details in the database |
+| | 23. The system confirms the creation of the proposal to the user |
 
 ### Alternative Flows
 #### **3a User cancels the action**
