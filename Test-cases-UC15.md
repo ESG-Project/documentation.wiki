@@ -18,4 +18,4 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-07.** [Validate the adress with Código de Endereçamento Postal(CEP),adress,number,complement,neighborhood,city,UF, latitude and longitude](TC-UC15-07)
 * **TC-UC15-08.** [Invalid CEP](TC-UC15-08)
 * **TC-UC15-09.** [Blank CEP field](TC-UC15-09)
-* **TC-UC15-09.** [Validate the "Não sei meu CEP" link](TC-UC15-09)
+* **TC-UC15-10.** [Validate the "Não sei meu CEP" link](TC-UC15-10)
