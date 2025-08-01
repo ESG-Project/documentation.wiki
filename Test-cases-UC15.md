@@ -11,9 +11,5 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 ## Proposal creation section                                                                                 
 * **TC-UC15-03.** [Create title, objective(s) and code proposal](TC-UC15-03)                                                                                             
 * **TC-UC15-04.** [Invalid proposal title with valid objectives](TC-UC15-04)                                                                                           
-* **TC-UC15-05.** [Invalid proposal objectives with valid tile](TC-UC15-05)                                                                                             
-                                                                                             
-
-
-
-
+* **TC-UC15-05.** [Invalid proposal objectives with valid tile](TC-UC15-05)
+* **TC-UC15-06.** [Invalid proposal objectives with invalid tile](TC-UC15-06)
