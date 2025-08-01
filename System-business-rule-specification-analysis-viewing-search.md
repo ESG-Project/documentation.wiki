@@ -36,6 +36,5 @@ This business rule defines how users can search for and view phytosociological a
 
 ## Related Documents
 - [System Use Case Specification: Search Analysis](System-use-case-specification-search-phytosociological-analysis)
-- [System Interaction Diagram: Search and Display Analysis](System-interaction-diagram-search-analysis)
 
 ---
