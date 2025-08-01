@@ -21,6 +21,6 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-10.** [Validate the "Não sei meu CEP" link](TC-UC15-10)
 
 ## Proposal investments section
-* **TC-UC15-11.** [Validate the proposal investments with selected products](TC-UC15-11)
+* **TC-UC15-11.** [Validate the proposal investments with mobilization products offered by the company](TC-UC15-11)
 
 
