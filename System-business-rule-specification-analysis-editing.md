@@ -34,5 +34,4 @@ This business rule defines the conditions under which a phytosociological analys
 - Editing is disabled once the analysis is locked or used in compensation
 
 ## Related Documents
-- [System Use Case Specification: Edit Analysis](System-use-case-specification-edit-analysis)
-- [System Interaction Diagram: Modify Analysis](System-interaction-diagram-edit-analysis)
+- [System Use Case Specification: Edit Analysis](System-use-case-specification-edit-phytosociological-analysis-information)
