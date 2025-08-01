@@ -19,3 +19,8 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-08.** [Invalid CEP](TC-UC15-08)
 * **TC-UC15-09.** [Blank CEP field](TC-UC15-09)
 * **TC-UC15-10.** [Validate the "Não sei meu CEP" link](TC-UC15-10)
+
+## Proposal investments section
+* **TC-UC15-11.** [Validate the investments with products](TC-UC15-11)
+
+
