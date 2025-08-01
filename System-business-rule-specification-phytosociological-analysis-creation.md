@@ -39,8 +39,7 @@ This business rule defines the requirements for creating a new Phytosociological
 - Justifications for exceptions must be documented and auditable
 
 ## Related Documents
-- [System Use Case: Create Analysis](System-use-case-specification-create-analysis)
-- [System UI Specification: New Analysis Form](System-ui-specification-analysis-form)
+- [System Use Case: Create Analysis](System-use-case-specification-create-phytosociological-analysis)
 - [Requirements Traceability](Requirements-traceability)
 
 ---
