@@ -33,5 +33,4 @@ This business rule defines the deletion constraints for a phytosociological anal
 - Admins may restrict deletion to certain roles
 
 ## Related Documents
-- [System Use Case Specification: Delete Analysis](System-use-case-specification-delete-analysis)
-- [System Interaction Diagram: Delete Workflow](System-interaction-diagram-delete-analysis)
+- [System Use Case Specification: Delete Analysis](System-use-case-specification-delete-phytosociological-analysis)
