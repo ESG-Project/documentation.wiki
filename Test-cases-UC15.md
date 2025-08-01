@@ -17,3 +17,4 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 ## Proposal Adress Section
 * **TC-UC15-07.** [Validate the adress with Código de Endereçamento Postal(CEP),number, complement, latitude and longitude](TC-UC15-07)
 * **TC-UC15-08.** [Invalid CEP](TC-UC15-08)
+* **TC-UC15-09.** [Blank CEP field](TC-UC15-09)
