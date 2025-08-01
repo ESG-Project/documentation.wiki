@@ -24,8 +24,8 @@ Each test case is documented in a separate file following this structure:
 
 | Step | Description | Input data | Expected result |
 |------|-------------|------------|----------------|
-| **1** | [Step one]  | Input value | [Expected behavior of the system]   |
-| **2** |  [Step two]| Input value | [Expected behavior of the system]   |     
+| **1** | [Description of step one]  | Input value | [Expected behavior of the system]   |
+| **2** |  [Description of step two]| Input value | [Expected behavior of the system]   |     
 
 ## Notes
 - Test cases should be clear, unambiguous, and testable
