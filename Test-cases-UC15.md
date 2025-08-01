@@ -9,7 +9,7 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-02.** [Display list of proposals of all clients](TC-UC15-02)
 
 ## Proposal Creation Section                                                                                 
-* **TC-UC15-03.** [Validate title, objective(s) and code proposal](TC-UC15-03)                                                                                             
+* **TC-UC15-03.** [Validate proposal title, objective(s) and code](TC-UC15-03)                                                                                             
 * **TC-UC15-04.** [Invalid proposal title with valid objectives](TC-UC15-04)                                                                                           
 * **TC-UC15-05.** [Invalid proposal objectives with valid tile](TC-UC15-05)
 * **TC-UC15-06.** [Invalid proposal objectives with invalid tile](TC-UC15-06)
