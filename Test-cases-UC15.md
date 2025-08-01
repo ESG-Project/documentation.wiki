@@ -23,5 +23,6 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 ## Proposal investments section
 * **TC-UC15-11.** [Validate the proposal investments with mobilization products offered by the company](TC-UC15-11)
 * **TC-UC15-12.** [Validate the proposal investments with the creation of mobilization products](TC-UC15-12)
+* **TC-UC15-13.** [Validate the proposal investments with with products of undefined type offered by the company](TC-UC15-13)
 
 
