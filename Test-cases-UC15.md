@@ -27,5 +27,8 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-14.** [Validate the proposal investments with the creation of products of undefined type](TC-UC15-14)
 * **TC-UC15-15.** [Blank field of product name in the product creation](TC-UC15-15)
 * **TC-UC15-16.** [Invalid product name in the product creation](TC-UC15-16)
+* **TC-UC15-17.** [Blank field of product offered by the company](TC-UC15-17)
+
+
 
 
