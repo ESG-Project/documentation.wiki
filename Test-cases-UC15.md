@@ -23,7 +23,7 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 ## Proposal investments section
 * **TC-UC15-11.** [Validate the proposal investments with mobilization products offered by the company](TC-UC15-11)
 * **TC-UC15-12.** [Validate the proposal investments with the creation of mobilization products](TC-UC15-12)
-* **TC-UC15-13.** [Validate the proposal investments with products of undefined type offered by the company](TC-UC15-13)
+* **TC-UC15-13.** [Validate the proposal investments with products of undefined type offered by the company maintaning the existing value](TC-UC15-13)
 * **TC-UC15-14.** [Validate the proposal investments with the creation of products of undefined type](TC-UC15-14)
 * **TC-UC15-15.** [Blank field of product name in the product creation](TC-UC15-15)
 * **TC-UC15-16.** [Invalid product name in the product creation](TC-UC15-16)
