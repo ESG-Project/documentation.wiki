@@ -13,6 +13,7 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-04.** [Invalid proposal title with valid objectives](TC-UC15-04)                                                                                           
 * **TC-UC15-05.** [Invalid proposal objectives with valid tile](TC-UC15-05)
 * **TC-UC15-06.** [Invalid proposal objectives with invalid tile](TC-UC15-06)
+* **TC-UC15-20.** [Validate objective deletion](TC-UC15-20)
 
 ## Proposal Adress Section
 * **TC-UC15-07.** [Validate the proposal adress with Código de Endereçamento Postal(CEP),adress,number,complement,neighborhood,city,UF, latitude and longitude](TC-UC15-07)
