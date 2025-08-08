@@ -22,7 +22,7 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-10.** [Validate the "Não sei meu CEP" link](TC-UC15-10)
 * **TC-UC15-21.** [Validate the proposal adress with city Código de Endereçamento Postal(CEP),adress,number,complement,neighborhood,city,UF, latitude and longitude](TC-UC15-21)
 
-## Proposal investments section
+## Proposal Investments Section
 * **TC-UC15-11.** [Validate the proposal investments with mobilization products offered by the company](TC-UC15-11)
 * **TC-UC15-12.** [Validate the proposal investments with the creation of mobilization products](TC-UC15-12)
 * **TC-UC15-13.** [Validate the proposal investments with products of undefined type offered by the company maintaning the existing value](TC-UC15-13)
@@ -32,6 +32,8 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-17.** [Blank field of product offered by the company](TC-UC15-17)
 * **TC-UC15-18.** [Validate the proposal investments with products of undefined type offered by the company changing the existing value](TC-UC15-18)
 * **TC-UC15-19.** [Validate the product deletion](TC-UC15-19)
+
+## Proposal Payment Section
 
 
 
