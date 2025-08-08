@@ -16,10 +16,11 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-20.** [Validate objective deletion](TC-UC15-20)
 
 ## Proposal Adress Section
-* **TC-UC15-07.** [Validate the proposal adress with Código de Endereçamento Postal(CEP),adress,number,complement,neighborhood,city,UF, latitude and longitude](TC-UC15-07)
+* **TC-UC15-07.** [Validate the proposal adress with street Código de Endereçamento Postal(CEP),adress,number,complement,neighborhood,city,UF, latitude and longitude](TC-UC15-07)
 * **TC-UC15-08.** [Invalid proposal CEP](TC-UC15-08)
 * **TC-UC15-09.** [Blank proposal CEP field](TC-UC15-09)
 * **TC-UC15-10.** [Validate the "Não sei meu CEP" link](TC-UC15-10)
+* **TC-UC15-21.** [Validate the proposal adress with city Código de Endereçamento Postal(CEP),adress,number,complement,neighborhood,city,UF, latitude and longitude](TC-UC15-21)
 
 ## Proposal investments section
 * **TC-UC15-11.** [Validate the proposal investments with mobilization products offered by the company](TC-UC15-11)
