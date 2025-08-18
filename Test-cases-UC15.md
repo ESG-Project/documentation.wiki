@@ -41,7 +41,7 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-26.** [Validate the weekly installment payment and down payment in percentage value](TC-UC15-26)
 * **TC-UC15-27.** [Validate the weekly installment payment and down payment in money value](TC-UC15-27)
 * **TC-UC15-28.** [Validate the monthly installment payment](TC-UC15-28)
-* **TC-UC15-28.** [Validate the personalized installment payment](TC-UC15-28)
+* **TC-UC15-29.** [Validate the personalized installment payment](TC-UC15-29)
 
 
 
