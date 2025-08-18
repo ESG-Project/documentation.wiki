@@ -34,7 +34,7 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-19.** [Validate the product deletion](TC-UC15-19)
 
 ## Proposal Payment Section
-* **TC-UC15-22.** [Validate the payment in cash with a defined due date](TC-UC15-22)
+* **TC-UC15-22.** [Validate the payment in cash with a defined due date and down payment in percentage](TC-UC15-22)
 * **TC-UC15-23.** [Validate the payment in cash at the end of the project](TC-UC15-23)
 * **TC-UC15-24.** [Validate the weekly installment payment](TC-UC15-24)
 * **TC-UC15-25.** [Validate the monthly installment payment](TC-UC15-25)
