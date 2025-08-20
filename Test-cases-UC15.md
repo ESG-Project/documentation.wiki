@@ -47,7 +47,10 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 
 ## Proposal Deadlines Sections
 * **TC-UC15-32.** [Validate the deadlines for deliverable products](TC-UC15-32)
-* **TC-UC15-33.** [Blank field of end of operation](TC-UC15-33)
+* **TC-UC15-33.** [Blank fields of start of operation and end of operation](TC-UC15-33)
+* **TC-UC15-34.** [Start of operation after the end of operation](TC-UC15-34)
+
+
 
 
 
