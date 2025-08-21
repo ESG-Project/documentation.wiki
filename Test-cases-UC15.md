@@ -45,10 +45,17 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-30.** [Validate the personalized installment payment and down payment in percentage value](TC-UC15-30)
 * **TC-UC15-31.** [Validate the personalized installment payment and down payment in money value](TC-UC15-31)
 
-## Proposal Deadlines Sections
+## Proposal Deadlines Section
 * **TC-UC15-32.** [Validate the deadlines for deliverable products](TC-UC15-32)
 * **TC-UC15-33.** [Blank fields of start of operation and end of operation](TC-UC15-33)
 * **TC-UC15-34.** [Start of operation after the end of operation](TC-UC15-34)
+
+## Proposal Exclusions Section
+* **TC-UC15-35.** [Validate the exclusions](TC-UC15-35)
+* **TC-UC15-36.** [Blank field of exclusion](TC-UC15-36)
+
+
+
 
 
 
