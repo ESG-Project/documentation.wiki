@@ -55,6 +55,12 @@ This document provides a detailed list of all test cases from Use Case 15. They 
 * **TC-UC15-36.** [Blank field of exclusions](TC-UC15-36)
 * **TC-UC15-37.** [Invalid exclusion](TC-UC15-37)
 
+## Proposal Documentation Section
+* **TC-UC15-38.** [Validate the documentation](TC-UC15-38)
+* **TC-UC15-39.** [Validate the documentation deletion](TC-UC15-39)
+
+## Proposal Overview Section
+* **TC-UC15-40.** [Validate the proposal overview](TC-UC15-40)
 
 
 
