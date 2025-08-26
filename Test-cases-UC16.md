@@ -2,4 +2,6 @@
 
 ## Test Cases for Use Case 16
 
-This document provides a detailed list of all test cases from Use Case 16. They validate the complete process of downloading commercial proposals for clients.
+This document provides a test case from Use Case 16. It validates the process of downloading commercial proposals for clients.
+
+* **TC-UC16-01.** [Validate the commercial proposal download](TC-UC16-01)
