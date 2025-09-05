@@ -80,25 +80,32 @@ As a [role], I want to [action] so that [benefit]
 
 | **ID** | **User Story** | **Status** | **Classification** |
 |---|---|---|---|
-| US25 | As a user, I want to create a new phytosociological analysis **only from an existing project**, filling in required fields (Title, Start Date, Number of Plots, Plot Area, Total Forest Area) so that I can correctly register a new forest inventory. The system must automatically calculate the Sampled Area, and require justification if manually changed. | Pending | Product |
-| US26 | As a user, I want to view a list of analyses linked to a selected project, with key information (Title, Plots, Plot Area, Total Area, Sampled Area, Start Date), so that I can quickly access and manage them. The list must support search, ordering, pagination, and show a clear message if no results are found. | Pending | Product |
-| US27 | As a user, I want to edit fields of an existing analysis (Title, Description, Date, Number of Plots, Plot Area, Total Area), so that I can update or correct information. The same validations from creation must apply, and changes require explicit confirmation. | Pending | Product |
-| US28 | As a user, I want to permanently delete an analysis, with a required confirmation step, so that I can remove outdated or incorrect records. | Pending | Product |
-| US29 | As a user, I want to access the "Species Data" tab **of an active and selected analysis**, so that I can start entering or importing specimen measurements. | Pending | Product |
-| US30 | As a user, I want to add a new specimen by selecting its species (with real-time autocomplete), plot number or “Isolated”, and providing required measurements (Height and at least one CBH/CAP), so that I can accurately record tree data. The system must automatically calculate DAP and Basal Area. | Pending | Product |
-| US31 | As a user, if a searched species is not found, I want to create a new one (Scientific Name and Family required, Popular Name optional) so that my workflow is not interrupted. As an administrator, I want to manage the complete species list (approve, edit, delete) ensuring consistency and uniqueness of Scientific Names. | Pending | Product |
-| US32 | As a user, I want to import multiple specimens from an Excel or CSV file using a standard template, so that I can streamline large data entries. The system must validate file structure and values, report detailed errors, and allow importing valid rows while reviewing invalid ones. | Pending | Product |
-| US33 | As a user, I want to view a paginated table of specimens for a selected analysis, with sortable columns (Plot, Species, Family, Avg CAP, Height, Date), so that I can verify the data entered. | Pending | Product |
-| US34 | As a user, I want to click on a specimen to view its full details (Plot, Species, Height, CAPs, Date, Category), so that I can validate the record. | Pending | Product |
-| US35 | As a user, I want to request changes to specific specimen fields (Species, Family, Height), providing a mandatory comment, so that I can correct or improve data. | Pending | Product |
-| US36 | As an administrator, I want to view all specimen change requests with details (Specimen ID, Current vs Proposed Data, Requester, Date, Status, Comment), and filter them by status, user, or analysis. | Pending | Product |
-| US37 | As an administrator, I want to approve or reject specimen change requests, requiring a reason for rejection, so that I can maintain data integrity. Approved requests must update calculations (DAP, Basal Area, Family if applicable) and register history. | Pending | Product |
-| US38 | As a user, I want to access a consolidated dashboard for a selected analysis, displaying key indicators (Total Individuals, Total Species, Plots, Basal Area, Density, Volume, Diversity Indices, etc.) and graphical results (Phytosociological Parameters and Collector Curve), so that I can have a real-time overview of the analysis. | Pending | Product |
-| US39 | As a user, I want the system to automatically calculate and display phytosociological parameters (Density, Dominance, Frequency, IVC, IVI, etc.) by species, so that I can perform detailed ecological analysis. | Pending | Product |
-| US40 | As a user, I want to generate and view a detailed forest inventory table with specimen-level data and aggregated statistics (Mean, Std Dev, Variance, Sampling Error, CV, CI), so that I can validate results and prepare technical reports. The table must allow filters and column customization. | Pending | Product |
-| US41 | As a user, I want to view consolidated results of Total Volume and Density in the Environmental Impact Assessment section, so that I can plan compensatory projects. | Pending | Product |
-| US42 | As a user, I want the system to calculate and display environmental compensation and forest replacement obligations, so that I can comply with environmental legislation. | Pending | Product |
-| US43 | As a user, I want to export reports, tables, and graphics in multiple formats (PDF, CSV, Excel, PNG, JPEG), and optionally download all project data in a ZIP file, so that I can share, present, and archive results. | Pending | Product |
+| US24 | As a technician, I want to view a dashboard with general statistical data about projects. | Pending | Incremental |
+
+## Phytosociological Analysis
+
+| **ID** | **User Story** | **Status** | **Classification** |
+|---|---|---|---|
+| US25 | As a user, I want to create a new analysis by entering basic information, so that I can organize and start a new forest inventory. | Pending | Product |
+| US26 | As a user, I want to view a list of all my registered analyses, so that I can quickly access the work I need to continue. | Pending | Product |
+| US27 | As a user, I want to edit the information of an existing analysis, so that I can correct or update general data as the work progresses. | Pending | Product |
+| US28 | As a user, I want to delete an analysis, so that I can remove incorrect or outdated entries from the system. | Pending | Product |
+| US29 | As a user, I want to access the "Species Data" section within a project, so that I can start entering field measurements. | Pending | Product |
+| US30 | As a user, I want to add a new specimen by selecting its species and filling in measurements like height and CBH, so that I can accurately record data for each tree. | Pending | Product |
+| US31 | As a user, while adding a specimen, I want the option to create a new species not yet in the system, so that my workflow is not interrupted. As an administrator, I want to manage the species list to ensure consistency. | Pending | Product |
+| US32 | As a user, I want to import field data in batch from a spreadsheet, so that I can streamline the data entry process for large projects. | Pending | Product |
+| US33 | As a user, I want to view a table with all specimens registered for a specific analysis, so that I can check the data that has been entered. | Pending | Product |
+| US34 | As a user, I want to click on a specimen in the list to see its complete details, so that I can perform a detailed verification of a specific record. | Pending | Product |
+| US35 | As a user, I want to request a change in a specimen's data, so that I can correct or update information. | Pending | Product |
+| US36 | As an administrator, I want to view a list of specimen data change requests, so that I can review the requested alterations. | Pending | Product |
+| US37 | As an administrator, I want to approve or reject changes in a specimen request, so that I can maintain data integrity. | Pending | Product |
+| US38 | As a user, I want to quickly access a consolidated dashboard with key phytosociological analysis indicators, to get an overview and investigate project metrics. | Pending | Product |
+| US39 | As a user, I want the system to automatically calculate and display all phytosociological parameters by species, so that I can conduct in-depth analyses. | Pending | Product |
+| US40 | As a user, I want to generate and view a complete forest inventory table, so that I can validate data quality and prepare the technical report. | Pending | Product |
+| US41 | As a user, I want to verify the estimated total Volume and Density in the Environmental Impact Assessment section, so that I can plan compensatory projects. | Pending | Product |
+| US42 | As a user, I want the system to calculate and display environmental compensation obligations and forest replacement, so that I can comply with legislation. | Pending | Product |
+| US43 | As a user, I want to export and share project reports and tables in formats like PDF, Excel, or CSV, so that I can collaborate and present accurate data. | Pending | Product |
+
 
 ## Unspecified Epics
 
