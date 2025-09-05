@@ -60,6 +60,29 @@ The traceability matrix follows UML principles to show the relationships between
 | --- | --- | --- | --- |
 | US18 | ⟶ [UC18. Maintain financial transactions](System-use-case-specification-maintain-financial-transactions) | ⟹ [Financial management list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=256-10981&t=Y6sPI4bTeTQeGoJL-4), [Financial management register income page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=645-5026&t=Y6sPI4bTeTQeGoJL-4), [Financial management register expenditure page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=645-5029&t=Y6sPI4bTeTQeGoJL-4), [Financial management details  and edit income page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=645-5032&t=Y6sPI4bTeTQeGoJL-4), [Financial management details and edit expenditure page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=645-5035&t=Y6sPI4bTeTQeGoJL-4) | None |
 
+### Phytosociological Analysis
+| **Requirement** | **Realizes** | **Implementation** | **Dependencies** |
+| --- | --- | --- | --- |
+| US25 | ⟶ [UC19. Create phytosociological analysis](System-use-case-specification-create-phytosociological-analysis) | ⟹ [Analysis creation page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=663-8246&t=kjWnKm12Jh8N61i2-4) | US04 |
+| US26 | ⟶ [UC20. List analyses](System-use-case-specification-list-analyses) | ⟹ [Analysis list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=651-59031&t=kjWnKm12Jh8N61i2-4) | US25 |
+| US27 | ⟶ [UC21. Edit analysis](System-use-case-specification-edit-analysis) | ⟹ [Analysis edit page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=663-8246&t=kjWnKm12Jh8N61i2-4) | US25 |
+| US28 | ⟶ [UC22. Delete analysis](System-use-case-specification-delete-analysis) | ⟹ [Analysis delete confirmation modal](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=651-59031&t=kjWnKm12Jh8N61i2-4) | US25 |
+| US29 | ⟶ [UC23. Access species data section](System-use-case-specification-access-species-data-section) | ⟹ [Species data tab] | US25 |
+| US30 | ⟶ [UC24. Add specimen](System-use-case-specification-add-specimen) | ⟹ [Specimen register page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=651-59738&t=kjWnKm12Jh8N61i2-4) | US29 |
+| US31 | ⟶ [UC25. Maintain species list](System-use-case-specification-maintain-species-list) | ⟹ [Species list page], [Species register modal], [Species edit page] | US30 |
+| US32 | ⟶ [UC26. Import specimen data](System-use-case-specification-import-specimen-data) | ⟹ [Specimen import page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=682-7034&t=kjWnKm12Jh8N61i2-4) | US29 |
+| US33 | ⟶ [UC27. View specimen table](System-use-case-specification-view-specimen-table) | ⟹ [Specimen list page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=651-59496&t=kjWnKm12Jh8N61i2-4) | US29, US30 |
+| US34 | ⟶ [UC28. View specimen details](System-use-case-specification-view-specimen-details) | ⟹ [Specimen details page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=651-60119&t=kjWnKm12Jh8N61i2-4) | US33 |
+| US35 | ⟶ [UC29. Request specimen data change](System-use-case-specification-request-specimen-data-change) | ⟹ [Specimen edit request modal] | US34 |
+| US36 | ⟶ [UC30. List specimen change requests](System-use-case-specification-list-specimen-change-requests) | ⟹ [Change requests list page] | US35 |
+| US37 | ⟶ [UC31. Approve or reject specimen changes](System-use-case-specification-approve-reject-specimen-changes) | ⟹ [Change request review page] | US36 |
+| US38 | ⟶ [UC32. View analysis dashboard](System-use-case-specification-view-analysis-dashboard) | ⟹ [Analysis dashboard page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=651-59133&t=kjWnKm12Jh8N61i2-4) | US25, US29 |
+| US39 | ⟶ [UC33. Calculate phytosociological parameters](System-use-case-specification-calculate-phytosociological-parameters) | ⟹ [Parameters results page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=651-59133&t=kjWnKm12Jh8N61i2-4) | US30, US33 |
+| US40 | ⟶ [UC34. Generate forest inventory table](System-use-case-specification-generate-forest-inventory-table) | ⟹ [Inventory table page](https://www.figma.com/design/Qe6l1gqxM0AG2xADTJZWXh/Suassu?node-id=651-59318&t=kjWnKm12Jh8N61i2-4) | US39 |
+| US41 | ⟶ [UC35. View environmental impact metrics](System-use-case-specification-view-environmental-impact-metrics) | ⟹ [Environmental impact page] | US40 |
+| US42 | ⟶ [UC36. Calculate compensation obligations](System-use-case-specification-calculate-compensation-obligations) | ⟹ [Compensation results page] | US41 |
+| US43 | ⟶ [UC37. Export reports and data](System-use-case-specification-export-reports-and-data) | ⟹ [Export options modal], [Download page] | US40, US42 |
+
 ## UML Relationship Legend
 
 ### Realization (⟶)
