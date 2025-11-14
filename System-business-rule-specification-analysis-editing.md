@@ -15,7 +15,7 @@ This business rule defines the conditions under which a phytosociological analys
 
 ## Implementation Details
 - Edit button only visible to authorized users
-- Editable fields: Title, Description, Collection Dates, Plot Data, Form Factor
+- Editable fields: Title, Description, Collection Dates, Plot Data,
 - Validations enforced: required fields, format, range checks
 - Auto-calculation logic re-triggered when relevant fields change
 - Changes logged for audit purposes
