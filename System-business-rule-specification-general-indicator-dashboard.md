@@ -253,8 +253,7 @@ Where:
 - **Altura** = tree height (m)  
 - **Área_parcelas** = total sampled area (m²)  
 - **Área_amostrada_ha** = total sampled area (ha)  
-- **p_i** = relative proportion of individuals of species *i*  
-    ( pᵢ = nᵢ / N )  
+- **p_i** = relative proportion of individuals of species *i* ( pᵢ = nᵢ / N )  
 - **n_i** = number of individuals of species *i*  
 - **DA_i** = absolute density of species *i* (ind/ha)  
 - **DR_i** = relative density of species *i* (%)  
