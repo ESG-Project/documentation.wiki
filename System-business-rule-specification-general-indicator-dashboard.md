@@ -115,8 +115,6 @@ Values shown in prototypes are **placeholders only**.
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
 | 1.0 | 2025-07-29 | System | Initial version |
-| 1.1 | 2025-11-14 | ChatGPT | Updated to match prototype visuals and clarified mock data usage |
-| 1.2 | 2025-11-14 | ChatGPT | Corrected Collector’s Curve axis to m² (requested update) |
 
 ---
 
