@@ -1,6 +1,10 @@
 [← Home](Home) / [Requirements](Requirements) / [Business Rules](Business-rules)
 
+# BR12 – Specimen Details
+
 This business rule details the comprehensive display of information for an individual specimen when selected by a user.
+
+---
 
 ## Rule Details
 
@@ -13,23 +17,49 @@ This business rule details the comprehensive display of information for an indiv
 | **Priority** | Medium |
 | **Status** | Active |
 
+---
+
 ## Implementation Details
-- Upon selecting a specimen from the list, the system displays all its complete details.
-- Displayed attributes include: **ID**, **Plot**, **Species**, **Family**, **DBH**, **CBHs** (all recorded values), **Height**, **Basal Area**, **Registration Date**, and **Observations**.
-- The details view is read-only, unless an edit action is explicitly initiated (covered by BR13).
+- When the user selects a specimen from the Specimen List (BR11), the system displays a **read-only detailed view** of all data associated with that specimen.
+- Displayed attributes include:
+  - **ID**
+  - **Plot**
+  - **Species**
+  - **Family**
+  - **CAP1…CAP6** (raw circumference inputs)
+  - **ABI** (Individual Basal Area, computed from CAP1…CAP6)
+  - **CAP Mean** (computed)
+  - **DBH (DAP)** in cm and m (computed)
+  - **Basal Area (G)** in m² (computed)
+  - **Height**
+  - **Volume** and **Volume³** (computed)
+  - **Registration Date**
+  - **Observations**
+- All computed attributes follow the formulas defined in **BR11 – Calculation Rules**.
+- The view is **read-only**, unless the user initiates an edit operation (see BR13).
+
+---
 
 ## Related Components
-- Specimen Detail View
-- Data Display Panels
+- Specimen Detail View  
+- Data Display Panels  
+
+---
 
 ## History
+
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
 | 1.0 | 2025-07-29 | System | Initial version |
 
+---
+
 ## Notes
-- Critical for detailed data verification and quality assurance.
-- Consolidates all relevant information about a single specimen.
+- Ensures full transparency of all measurement inputs (CAP1…CAP6) and derived metrics.
+- Supports verification, validation, and auditing of specimen records.
+- Computed attributes (ABI, CAP Mean, DBH, Basal Area, Volume) are **never manually entered**, ensuring data consistency.
+
+---
 
 ## Related Documents
 - [System Use Case Specification: View Specimen Details](System-use-case-specification-view-specimen-details)
