@@ -58,6 +58,7 @@ All remaining fields (**ABI**, CAP Mean, DAP, basal area in m², and volume) are
 
 ABI corresponds to the **sum of basal areas derived from each CAP measurement**:
 ABI = (CAP1²)/(4π) + (CAP2²)/(4π) + (CAP3²)/(4π) + (CAP4²)/(4π) + (CAP5²)/(4π) + (CAP6²)/(4π)
+
 **Where:**
 - ABI is expressed in **cm²**.
 
