@@ -40,11 +40,66 @@ This business rule defines the requirements for adding new specimens, including 
 - [System Use Case Specification: Add Specimen](System-use-case-specification-add-specimen)
 - [System Interaction Diagram: Specimen Data Entry](System-interaction-diagram-specimen-data-entry)
 
-### Notes:
-- The DBH is in cm; to calculate the basal area in m², you must convert DBH(cm) to DBH(m) => DBH(m) = DBH(cm)/100
-- The basal area is calculated using the formula: G = (π . DBH²)/4
+### Notes — Measurement and Calculation Rules
 
-Label 
-- CBH = CAP
-- DBH = DAP
-- G = Basal Area
+When registering a specimen, only the following inputs are manually provided:
+- **CAP1**
+- **CAP2**
+- **CAP3**
+- **CAP4**
+- **CAP5**
+- **CAP6**
+
+All remaining fields (**ABI**, CAP Mean, DAP, basal area in m², and volume) are computed automatically according to the rules below.
+
+---
+
+## 1. Area Basal Individual (ABI)
+
+ABI corresponds to the **sum of basal areas derived from each CAP measurement**:
+ABI = (CAP1²)/(4π) + (CAP2²)/(4π) + (CAP3²)/(4π) + (CAP4²)/(4π) + (CAP5²)/(4π) + (CAP6²)/(4π)
+**Where:**
+- ABI is expressed in **cm²**.
+
+---
+
+## 2. CAP Médio (Mean Circumference)
+
+The mean circumference is derived **from ABI**, not from the arithmetic average:
+CAP_mean = √( ABI × 4π )
+
+## 3. DAP / DBH (Diameter)
+
+### DAP in centimeters:
+DAP(cm) = CAP_mean / π
+
+### DAP in meters:
+DAP(m) = DAP(cm) / 100
+
+### DAP squared:
+DAP²(m²) = DAP(m) × DAP(m)
+
+---
+
+## 4. Basal Area (G)
+
+Since ABI is in cm²:
+G(m²) = ABI / 10,000
+
+---
+
+## 5. Volume (Vol)
+
+The specimen volume is computed as:
+Vol = G(m²) × Height
+
+### Volume cubed (if required):
+Vol³ = Vol × Vol × Vol
+
+---
+
+## 6. Label Mapping
+- **CAP = CBH** (Circumference at Breast Height)  
+- **DAP = DBH** (Diameter at Breast Height)  
+- **ABI = Individual Basal Area (sum of CAP-based areas)**  
+- **G = Basal Area (m²)**
