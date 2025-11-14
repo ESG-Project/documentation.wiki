@@ -15,7 +15,7 @@ This business rule details the comprehensive display of information for an indiv
 
 ## Implementation Details
 - Upon selecting a specimen from the list, the system displays all its complete details.
-- Displayed attributes include: **ID**, **Plot**, **Species**, **Family**, **DBH**, **CBHs** (all recorded values), **Height**, **Basal Area**, **Registration Date**, **Coordinates** (latitude and longitude), and **Observations**.
+- Displayed attributes include: **ID**, **Plot**, **Species**, **Family**, **DBH**, **CBHs** (all recorded values), **Height**, **Basal Area**, **Registration Date**, and **Observations**.
 - The details view is read-only, unless an edit action is explicitly initiated (covered by BR13).
 
 ## Related Components
