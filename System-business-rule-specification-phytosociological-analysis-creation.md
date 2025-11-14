@@ -18,7 +18,7 @@ This business rule defines the requirements for creating a new Phytosociological
 ## Implementation Details
 - Creation must be initiated from within a selected and existing Project
 - The form must validate the presence and format of all required fields
-- Sampled Area must be calculated based on Plot Data unless an exception is explicitly justified
+- Sampled Area must be calculated based on Plot Data unless an exception is explicitly justified (AM = QP/AP)
 - Form Factor values must be validated against standard acceptable ranges
 - Prevent save if required information is missing
 - Provide user feedback with validation messages
@@ -43,3 +43,7 @@ This business rule defines the requirements for creating a new Phytosociological
 - [Requirements Traceability](Requirements-traceability)
 
 ---
+Legenda:
+- AM = Área Amostrada
+- P = Quantidade de Parcelas
+- AP = Área da Parcela
