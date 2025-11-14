@@ -1,42 +1,67 @@
 [← Home](Home) / [Requirements](Requirements) / [Business Rules](Business-rules)
 
-This business rule defines the generation and display of a detailed forest inventory table, including both raw and aggregated statistical data for an analysis.
+This business rule defines the content, behavior, and structure of the **Forest Inventory** view within a phytosociological analysis.  
+All values shown in the prototype are **mock data** and must not be interpreted as real analytical results.
 
 ## Rule Details
 
 | Field | Content |
 |-------|---------|
 | **Identification** | BR17 |
-| **Business Rule** | Detailed Forest Inventory |
-| **Description** | Generates a complete forest inventory table with raw specimen data and aggregated statistics, offering customization and filtering. |
+| **Business Rule** | Forest Inventory View |
+| **Description** | Displays raw specimen data and summary inventory indicators, including volume, basal area, density, and dataset-level metrics. |
 | **Source** | System Requirements |
-| **Priority** | High |
+| **Priority** | Medium |
 | **Status** | Active |
 
 ## Implementation Details
-- The **"Forest Inventory" tab** allows users to generate and view a comprehensive table of the forest inventory.
-- The table displays **raw data for each specimen** (including Height (m), DBH (cm), Individual Volume (m³), and Individual Basal Area (m²)).
-- **Aggregated statistics by species** are included: Mean, Standard Deviation, and Variance for DBH, Height, and Basal Area.
-- **General sample inventory statistics** for the analysis are also displayed: Sampling Error (for Density, Basal Area, Volume), Significance Level, Coefficient of Variation (CV), and Confidence Interval (CI).
-- **Intermediate calculations** such as DBH (m), DBH² (m), Individual Basal Area (IBA) or Total IBA, and Form Factor can be displayed or used as a basis for columns.
-- Users have the option to **customize which columns to display** for relevant information.
-- The table is **paginable** and supports **advanced filters** (e.g., by species, by plot, by DBH/Height range, by volume range).
+
+- The **"Inventário Florestal" tab** provides a structured view of the forest inventory for the selected analysis.
+- A **horizontal bar chart** displays the main inventory indicators for the analysis:
+  - **Volume (m³/ha)**
+  - **Área Basal (m²/ha)**
+  - **Densidade (ind/ha)**
+- A set of **summary indicator cards** displays key metrics:
+  - Número de indivíduos  
+  - Número de espécies  
+  - DAP Médio (cm)  
+  - Altura Média (m)  
+  - Densidade (ind/ha)  
+  - Volume Total (mst ou m³)
+- A **paginated and sortable table** displays individual specimen data, including:
+  - ID  
+  - Espécie  
+  - Volume Ind. (m³)  
+  - Parcela  
+  - DAP (cm)  
+  - Altura (m)  
+  - Área Basal (m²)  
+  - Desvio Padrão (se aplicável por espécie)
+- A **search bar** allows filtering by species, plot, ID, DBH, height, or volume.
+- Edit (✏️) and delete (🗑️) actions are available for each specimen.
+- All indicators update automatically when specimen data is inserted, edited, or deleted.
 
 ## Related Components
-- Forest Inventory Report Generator
-- Data Aggregation Module
-- Table Display Component
+
+- Inventory Calculation Module  
+- Forest Inventory Table Component  
+- Specimen Data Store  
+- Chart Rendering Engine  
 - Filtering and Pagination Controls
 
 ## History
+
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
 | 1.0 | 2025-07-29 | System | Initial version |
 
 ## Notes
-- Essential for validating data quality and ensuring the robustness of the survey.
-- Provides all necessary information for final technical reports.
+
+- All displayed values in the prototype are placeholders and must not be treated as real results.  
+- This view focuses on **raw specimen-level data** and **basic inventory metrics**.  
+- Advanced statistical indicators (sampling error, variance, CV, CI) are **not part of this screen** and may be implemented in a separate reporting feature.
 
 ## Related Documents
-- [System Use Case Specification: Generate Forest Inventory](System-use-case-specification-generate-forest-inventory)
+
+- [System Use Case Specification: View Forest Inventory](System-use-case-specification-view-forest-inventory)  
 - [System Interaction Diagram: Inventory Data Flow](System-interaction-diagram-inventory-data-flow)
