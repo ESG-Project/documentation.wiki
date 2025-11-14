@@ -45,5 +45,6 @@ This business rule defines the requirements for adding new specimens, including 
 - The basal area is calculated using the formula: G = (π . DBH²)/4
 
 Label 
+- CBH = CAP
 - DBH = DAP
 - G = Basal Area
