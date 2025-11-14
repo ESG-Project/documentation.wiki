@@ -15,8 +15,8 @@ This business rule defines the requirements for adding new specimens, including 
 
 ## Implementation Details
 - Mandatory fields for new specimens: Species, Plot (number or "Isolated"), Height (m), and at least one CBH (cm) value (up to 6 possible).
-- Optional fields: Family (auto-populated, editable if species not found), Category (Exotic, Invasive Exotic, Protected by Law), Coordinates (latitude/longitude), and Observations (free text).
-- Real-time autocomplete for Species search.
+- Optional fields: Family (auto-populated, editable if species not found), Category (Exotic, Invasive Exotic, Protected by Law) and Observations (free text).
+- Real-time autocomplete for Species search by cache.
 - **Validations:** Height and CBH values must be greater than 0; CBH must have between 1 and 6 values.
 - **Automatic Calculations:** DBH (Diameter at Breast Height) and Basal Area (m²) are calculated by the system based on entered data.
 - Data validation occurs upon submission, and the operation can be canceled at any time.
