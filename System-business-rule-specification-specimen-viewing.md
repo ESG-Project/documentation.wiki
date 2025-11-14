@@ -59,8 +59,6 @@ Where:
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
 | 1.0 | 2025-07-29 | System | Initial version |
-| 1.1 | 2025-11-14 | ChatGPT | Added calculation rules for DBH conversion and basal area |
-
 ---
 
 ## Notes
